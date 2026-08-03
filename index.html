@@ -217,7 +217,6 @@ p{margin:0}
 .field--err input,.field--err select{border-color:var(--ember)}
 .field .err{display:none;color:#ffb4a1;font-size:.78rem;margin-top:.3rem}
 .field--err .err{display:block}
-.form__actions{display:flex;flex-direction:column;gap:.7rem;margin-top:4px}
 .form__note{font-size:.78rem;color:var(--ash);margin-top:.5rem;text-align:center}
 .form__ok{display:none;text-align:center;padding:18px 6px}
 .form__ok h3{font-size:1.5rem;margin-bottom:.4rem}
@@ -526,11 +525,8 @@ p{margin:0}
           <label for="f_msg">Consulta</label>
           <textarea id="f_msg" name="message" rows="3" placeholder="Contanos para cuántas personas, si ya tenés el terreno, etc. (opcional)"></textarea>
         </div>
-        <div class="form__actions">
-          <button class="btn btn--wa btn--block" id="leadWhatsapp" type="button">Enviar por WhatsApp</button>
-          <button class="btn btn--ember btn--block" id="leadEmail" type="button">Enviar por correo</button>
-        </div>
-        <p class="form__note">No compartimos tus datos. Elegí el canal que prefieras.</p>
+        <button class="btn btn--wa btn--block" id="leadWhatsapp" type="button" style="margin-top:4px">Enviar por WhatsApp</button>
+        <p class="form__note">Al enviar, te contactaremos por WhatsApp. No compartimos tus datos.</p>
       </div>
       <div class="form__ok">
         <h3>¡Listo! 🔥</h3>
@@ -640,12 +636,12 @@ const CONFIG = {
   // Medición de anuncios: pegá tus IDs y se disparan los eventos solos.
   analytics: {
     ga4Id: "",        // ej: "G-XXXXXXXXXX"  (Google Analytics 4)
-    metaPixelId: ""   // ej: "123456789012345" (Meta/Facebook Pixel)
+    metaPixelId: "1479118830642912"   // ej: "123456789012345" (Meta/Facebook Pixel)
   },
 
   // CRM: endpoint que recibe el lead por POST (JSON). Ver crm-google-apps-script.gs.
   // Si lo dejás "", el formulario igual funciona y manda al WhatsApp.
-  crm: { endpoint: "" },
+  crm: { endpoint: "https://script.google.com/macros/s/AKfycbx09aZK3ufUtoO57V1DVkabn9QCF6UVR0kqTh7zPK7Ckb48oQpB9nm1xO0lyRw7W90h/exec" },
 
   // Promo / barra superior de texto
   promo: {
@@ -953,41 +949,28 @@ function showSent(channel){
   $("#leadForm").classList.add("is-done");
 }
 
-function sendWhatsapp(){
+async function sendWhatsapp(){
   if(!validateLead()) return;
   const payload = buildLeadPayload();
-  const waMsg = `Hola, soy ${payload.name}. Celular: ${payload.phone}. Quincho: ${payload.design}.` +
-                (payload.message ? ` Consulta: ${payload.message}` : "");
-  track("whatsapp_click", { placement:"lead_form", design: payload.design });
-  window.open(waLink(waMsg), "_blank", "noopener");
-  showSent("whatsapp");
-}
 
-async function sendEmail(){
-  if(!validateLead()) return;
-  const payload = buildLeadPayload();
-  const btn = $("#leadEmail"); btn.disabled = true; btn.textContent = "Enviando…";
-
+  // POST al CRM en segundo plano; si falla, igual continúa con WhatsApp
   if(CONFIG.crm.endpoint){
-    try{
-      await fetch(CONFIG.crm.endpoint, {
-        method:"POST",
-        headers:{ "Content-Type":"text/plain;charset=utf-8" }, // evita preflight con Apps Script
-        body: JSON.stringify(payload)
-      });
-    }catch(e){ console.warn("CRM no respondió, probá por WhatsApp.", e); }
-  } else {
-    const subject = "Cotización quincho — " + payload.design;
-    const body = `Nombre: ${payload.name}\nCelular: ${payload.phone}\nQuincho: ${payload.design}\nConsulta: ${payload.message}\nOrigen: ${payload.source}`;
-    location.href = `mailto:${CONFIG.brand.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    fetch(CONFIG.crm.endpoint, {
+      method:"POST",
+      headers:{ "Content-Type":"text/plain;charset=utf-8" }, // evita preflight con Apps Script
+      body: JSON.stringify(payload)
+    }).catch(e => console.warn("CRM no respondió.", e));
   }
 
   track("lead_submit", { design: payload.design });
-  btn.disabled = false; btn.textContent = "Enviar por correo";
-  showSent("email");
+  track("whatsapp_click", { placement:"lead_form", design: payload.design });
+
+  const waMsg = `Hola, soy ${payload.name}. Celular: ${payload.phone}. Quincho: ${payload.design}.` +
+                (payload.message ? ` Consulta: ${payload.message}` : "");
+  window.open(waLink(waMsg), "_blank", "noopener");
+  showSent("whatsapp");
 }
 $("#leadWhatsapp").addEventListener("click", sendWhatsapp);
-$("#leadEmail").addEventListener("click", sendEmail);
 
 /* ---------- observa qué diseño mira la gente (embudo) ---------- */
 function watchDesignViews(){
