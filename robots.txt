@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miquincho.com.py/sitemap.xml
