@@ -2,11 +2,16 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- SEO primario -->
-<title>Quinchos en Asunción · Parrilla llave en mano | miquincho.com.py</title>
-<meta name="description" content="Tres diseños de quincho con parrilla en Asunción. Obra llave en mano por Hause: diseño, construcción y entrega. Pedí tu cotización por WhatsApp." />
-<link rel="canonical" href="https://miquincho.com.py/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<!-- SEO primario
+     OJO: el precio mínimo ("Gs. 48 millones") también figura en title, description, og/twitter,
+     en la imagen og-miquincho-v2.jpg, en el JSON-LD y en el HTML de modelos, escalera, preguntas y agenda.
+     La fuente de verdad es CONFIG.designs[].priceFromGs: si cambia, actualizá todo esto
+     (la consola avisa si un precio del HTML no coincide con CONFIG). -->
+<title>Quinchos llave en mano en Asunción desde Gs. 48 millones</title>
+<meta name="description" content="Quinchos con parrilla de 18, 30 y 42 m² en Asunción y Central. Diseño y obra de Hause, precio cerrado por escrito y visita sin costo." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://www.miquincho.com.py/" />
 
 <!-- Favicons e íconos de app -->
 <link rel="icon" type="image/x-icon" href="/imagenes/favicon.ico" />
@@ -14,729 +19,1036 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/imagenes/favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/imagenes/apple-touch-icon.png" />
 <link rel="manifest" href="/imagenes/site.webmanifest" />
-<meta name="theme-color" content="#16110D" />
+<meta name="theme-color" content="#F7F2E9" />
 
 <!-- Open Graph / redes sociales -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://miquincho.com.py/" />
+<meta property="og:site_name" content="Miquincho" />
+<meta property="og:url" content="https://www.miquincho.com.py/" />
 <meta property="og:locale" content="es_PY" />
-<meta property="og:title" content="miquincho.com.py — Quinchos con parrilla en Asunción" />
-<meta property="og:description" content="Tres diseños de quincho llave en mano. Diseño y obra por Hause. Pedí tu cotización por WhatsApp." />
-<meta property="og:image" content="https://miquincho.com.py/imagenes/og-cover.jpg" />
+<meta property="og:title" content="Tu quincho llave en mano, desde Gs. 48 millones" />
+<meta property="og:description" content="Tres modelos de 18, 30 y 42 m² en Asunción y Central. Precio cerrado por escrito y visita sin costo." />
+<meta property="og:image" content="https://www.miquincho.com.py/imagenes/og-miquincho-v2.jpg" />
+<meta property="og:image:secure_url" content="https://www.miquincho.com.py/imagenes/og-miquincho-v2.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Quincho con parrilla llave en mano — miquincho.com.py" />
+<meta property="og:image:alt" content="Diseño 3D de un quincho con parrilla, leñero e isla de mármol, junto al logo de Miquincho y el texto: Quinchos llave en mano desde Gs. 48 millones" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tu quincho llave en mano, desde Gs. 48 millones" />
+<meta name="twitter:description" content="Tres modelos de 18, 30 y 42 m² en Asunción y Central. Precio cerrado por escrito y visita sin costo." />
+<meta name="twitter:image" content="https://www.miquincho.com.py/imagenes/og-miquincho-v2.jpg" />
+<meta name="twitter:image:alt" content="Diseño 3D de un quincho con parrilla, leñero e isla de mármol, junto al logo de Miquincho y el texto: Quinchos llave en mano desde Gs. 48 millones" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<!-- Fuentes sin bloquear el primer render (con respaldo si no hay JS) -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
+<!-- Imagen del hero: se carga primero -->
+<link rel="preload" as="image" fetchpriority="high"
+      imagesrcset="imagenes/web/hero-pro-640.webp 640w, imagenes/web/hero-pro-960.webp 960w, imagenes/web/hero-pro-1280.webp 1280w, imagenes/web/hero-pro-1920.webp 1920w, imagenes/web/hero-pro-2560.webp 2560w"
+      imagesizes="(min-width: 960px) 55vw, 100vw" />
 
 <style>
 /* =====================================================================
-   quincho.com.py — sistema de diseño
-   Dirección: "la brasa". Carbón cálido (no negro plano) + brasa naranja-roja,
-   ladrillo paraguayo como segundo material, hueso/ceniza para secciones claras.
-   Firma: el resplandor de brasa + el divisor "parrilla" (rejilla horizontal)
-   que hereda las tres barras del logo Hause.
+   Miquincho (miquincho.com.py) · sistema visual
+   Un domingo en el quincho: la página arranca de día (hueso, luz clara para
+   elegir y comparar) y termina de noche junto al fuego (carbón), donde se agenda.
+   El fondo de cada sección avanza en ese recorrido.
    ===================================================================== */
 :root{
-  --carbon:#16110D;       /* lecho de carbón, casi negro pero cálido */
-  --carbon-2:#1F1813;
-  --ember:#E2491F;        /* brasa viva — CTA / acento principal */
-  --flame:#F2A33C;        /* llama ámbar — para degradados/realces */
-  --brick:#9E4A2E;        /* ladrillo visto */
-  --ash:#C9BFB2;          /* ceniza cálida */
-  --bone:#F6F1E7;         /* fondo claro */
-  --bone-2:#EFE7D8;
-  --ink:#211B16;          /* texto sobre claro */
-  --ink-soft:#5B5046;
-  --line:rgba(33,27,22,.14);
-  --line-dark:rgba(246,241,231,.14);
-
+  /* identidad */
+  --carbon:#16110D; --ember:#E2491F; --flame:#F2A33C; --bone:#EFE7D8;
+  /* derivados para contraste AA */
+  --ember-btn:#CC4219;   /* botones: texto blanco a 4,8:1 */
+  --ember-ink:#A8360F;   /* texto chico sobre hueso: 5,3:1 */
+  /* el domingo: de día a noche */
+  --day:#F7F2E9; --afternoon:#EFE7D8; --golden:#E8D9C2; --dusk:#46311F; --evening:#2A1E16; --night:#16110D;
+  --ink:#211B16; --ink-soft:#5B5046; --line:rgba(33,27,22,.16);
+  --light:#EFE7D8; --light-soft:#D5C8B5; --line-dark:rgba(239,231,216,.16);
   --display:'Fraunces', Georgia, 'Times New Roman', serif;
-  --body:'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-
-  --maxw:1180px;
-  --r:18px;
-  --shadow:0 24px 60px -24px rgba(22,17,13,.55);
-  --ember-glow:0 0 0 1px rgba(226,73,31,.35), 0 14px 40px -10px rgba(226,73,31,.45);
+  --body:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --wrap:1200px; --gut:20px; --head:60px; --r:18px;
 }
-
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;font-family:var(--body);color:var(--ink);background:var(--bone);
-  -webkit-font-smoothing:antialiased;line-height:1.55;
-}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.04;margin:0;letter-spacing:-.01em}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--day);line-height:1.5;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.04;letter-spacing:-.015em;margin:0}
 p{margin:0}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ember)}
-.sect{padding:88px 0}
-.sect--dark{background:var(--carbon);color:var(--bone)}
-.sect--brick{background:linear-gradient(180deg,var(--bone) 0%, var(--bone-2) 100%)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+:focus-visible{outline:3px solid var(--ember-btn);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:var(--flame)}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--carbon);color:#fff;padding:.7rem 1rem;border-radius:10px}
+.skip:focus{top:12px}
 
-/* botones */
-.btn{display:inline-flex;align-items:center;gap:.55rem;border:none;cursor:pointer;
-  font-family:var(--body);font-weight:600;font-size:1rem;border-radius:999px;
-  padding:.92rem 1.5rem;text-decoration:none;transition:transform .15s ease, box-shadow .2s ease, background .2s ease}
-.btn:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
-.btn--ember{background:linear-gradient(180deg,var(--flame),var(--ember));color:#fff;box-shadow:var(--ember-glow)}
-.btn--ember:hover{transform:translateY(-2px)}
-.btn--ghost{background:transparent;color:inherit;border:1.5px solid currentColor;opacity:.92}
-.btn--ghost:hover{opacity:1;transform:translateY(-2px)}
-.btn--wa{background:#1faa55;color:#fff}
-.btn--wa:hover{transform:translateY(-2px);box-shadow:0 14px 36px -12px rgba(31,170,85,.6)}
-.btn--block{width:100%;justify-content:center}
+/* ---------- botones ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:0 1.5rem;
+  border-radius:999px;border:0;font:600 1rem/1.1 var(--body);text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform .15s ease, background-color .15s ease}
+.btn--main{background:var(--ember-btn);color:#fff;box-shadow:0 12px 28px -14px rgba(204,66,25,.8)}
+.btn--main:hover{background:#B73A15;transform:translateY(-1px)}
+.btn--ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn--wa{background:#1B7F43;color:#fff}           /* verde oscurecido: 5,2:1 */
+.btn--wa:hover{background:#166A38}
+.btn--block{width:100%}
+.btn[disabled]{opacity:.7;cursor:progress;transform:none}
+.link2{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-weight:600;color:inherit;
+  text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;background:none;border:0;padding:0;cursor:pointer}
+.link2:hover{color:var(--ember-ink)}
+.dark .link2:hover{color:var(--flame)}
 
-/* ---------- barra promo ---------- */
-.promobar{background:linear-gradient(90deg,var(--ember),var(--brick));color:#fff;
-  font-size:.88rem;font-weight:500;text-align:center;padding:.6rem 18px;position:relative;z-index:60}
-.promobar[hidden]{display:none}
-.promobar b{font-weight:700}
+/* ---------- secciones: el paso del día ---------- */
+.sect{padding:72px 0}
+.dark{color:var(--light)}
+.t-afternoon{background:linear-gradient(var(--day),var(--afternoon) 120px)}
+.t-golden{background:linear-gradient(var(--afternoon),var(--golden) 120px)}
+.t-dusk{background:linear-gradient(var(--golden) 0,var(--dusk) 56px)}
+.t-evening{background:linear-gradient(var(--dusk),var(--evening) 140px)}
+.t-night{background:linear-gradient(var(--evening),var(--night) 140px)}
+.h2{font-size:clamp(2rem,6.6vw,3.4rem);max-width:17ch}
+.lead{margin-top:.8rem;font-size:1.06rem;color:var(--ink-soft);max-width:50ch}
+.dark .lead{color:var(--light-soft)}
 
 /* ---------- header ---------- */
-.head{position:sticky;top:0;z-index:50;background:rgba(22,17,13,.82);
-  backdrop-filter:saturate(140%) blur(10px);color:var(--bone);border-bottom:1px solid var(--line-dark)}
-.head__in{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--bone)}
-.brand__mark{width:34px;height:34px;flex:0 0 auto;color:var(--ember)}
-.brand__txt{display:flex;flex-direction:column;line-height:1}
-.brand__name{font-weight:700;font-size:1.06rem;letter-spacing:-.02em}
-.brand__name span{color:var(--ash);font-weight:500}
-.brand__tag{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin-top:3px}
-.nav{display:flex;align-items:center;gap:1.6rem}
-.nav a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--ash);transition:color .15s}
-.nav a:hover{color:var(--bone)}
-.head .btn{padding:.62rem 1.05rem;font-size:.9rem}
-.navtoggle{display:none}
+.head{position:sticky;top:0;z-index:40;height:var(--head);background:rgba(247,242,233,.92);
+  backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.head--night{background:rgba(22,17,13,.9);color:var(--light);border-color:var(--line-dark)}
+.head__in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;color:inherit;min-height:44px}
+.brand svg{width:30px;height:30px;color:var(--ember)}
+.brand b{font-weight:700;font-size:1.08rem;letter-spacing:-.02em}
+.nav{display:none;gap:1.5rem}
+.nav a{text-decoration:none;font-weight:500;font-size:.95rem;opacity:.82;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{opacity:1}
+.head .btn{display:none;min-height:44px;padding:0 1.1rem;font-size:.92rem}
 
-/* ---------- hero ---------- */
-.hero{position:relative;background:var(--carbon);color:var(--bone);overflow:hidden;
-  padding:96px 0 90px}
-.hero__glow{position:absolute;inset:auto -10% -40% 30%;height:120%;
-  background:radial-gradient(60% 60% at 50% 50%, rgba(226,73,31,.55), rgba(242,163,60,.18) 40%, transparent 70%);
-  filter:blur(8px);pointer-events:none;animation:breathe 7s ease-in-out infinite}
-@keyframes breathe{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
-.hero__in{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);margin:.5rem 0 .2rem}
-.hero h1 em{font-style:italic;color:var(--flame)}
-.hero__lead{font-size:1.12rem;color:var(--ash);max-width:34ch;margin:1rem 0 1.7rem}
-.hero__cta{display:flex;gap:.8rem;flex-wrap:wrap}
-.hero__trust{display:flex;gap:1.6rem;margin-top:2.2rem;flex-wrap:wrap}
-.hero__trust div{display:flex;flex-direction:column}
-.hero__trust b{font-family:var(--display);font-size:1.7rem;color:var(--bone)}
-.hero__trust span{font-size:.78rem;color:var(--ash);letter-spacing:.02em}
-.hero__media{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;position:relative;
-  box-shadow:var(--shadow);border:1px solid var(--line-dark)}
-.hero__media img{width:100%;height:100%;object-fit:cover}
+/* ---------- hero (de día) ---------- */
+.hero{position:relative;background:var(--day)}
+.hero__media{position:relative;margin:0;height:clamp(190px,30svh,330px);overflow:hidden;background:#d9cdb8}
+.hero__media img,.hero__media video{width:100%;height:100%;object-fit:cover;object-position:28% 60%}
+.tag3d{position:absolute;z-index:3;top:12px;right:12px;background:rgba(22,17,13,.8);color:#fff;
+  font:600 .75rem/1 var(--body);letter-spacing:.01em;padding:.45rem .7rem;border-radius:999px}
+.hero__copy{padding:14px var(--gut)}
+.hero h1{font-size:clamp(2.15rem,9.4vw,4.7rem)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--ember-btn)}
+.hero__what{margin-top:.75rem;font-size:1rem;color:var(--ink-soft);max-width:40ch}
+.hero__price{margin-top:.75rem;font-size:1rem}
+.hero__price b{font-family:var(--display);font-weight:600;font-size:1.45rem;letter-spacing:-.01em}
+.hero__actions{margin-top:.8rem;display:flex;flex-direction:column;align-items:stretch;gap:.15rem}
+.hero__actions .link2{align-self:center}
 
-/* slot de render (placeholder mientras llegan las imágenes) */
-.slot{position:relative;width:100%;height:100%;display:grid;place-items:center;text-align:center;
-  background:
-    repeating-linear-gradient(135deg,rgba(246,241,231,.04) 0 2px,transparent 2px 22px),
-    linear-gradient(160deg,var(--brick),var(--carbon-2));color:var(--ash)}
-.slot small{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-top:.4rem}
-.slot svg{opacity:.55}
+/* brasas: pocas, lentas, solo en hero y cierre */
+.embers{position:absolute;inset:auto 0 0 0;height:70%;pointer-events:none;z-index:2;overflow:hidden}
+.embers i{position:absolute;bottom:-6px;width:3px;height:3px;border-radius:50%;background:var(--flame);
+  box-shadow:0 0 6px 2px rgba(242,163,60,.55);opacity:0;animation:rise var(--d,6s) linear infinite;animation-delay:var(--t,0s)}
+.embers i:nth-child(odd){background:var(--ember);box-shadow:0 0 6px 2px rgba(226,73,31,.5)}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}15%{opacity:.85}100%{transform:translate(var(--x,10px),-180px);opacity:0}}
+.is-paused .embers i{animation-play-state:paused}
 
-/* ---------- divisor parrilla (firma) ---------- */
-.grate{height:26px;background:
-   repeating-linear-gradient(90deg,var(--carbon) 0 6px,transparent 6px 26px);
-   opacity:.16}
-.sect--dark .grate{background:repeating-linear-gradient(90deg,var(--bone) 0 6px,transparent 6px 26px);opacity:.12}
+/* franja de confianza */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bone)}
+.trust ul{list-style:none;margin:0;padding:12px var(--gut);display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:.88rem;font-weight:600}
+.trust li{display:flex;align-items:center;gap:.5rem}
+.trust li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember);flex:0 0 auto}
 
-/* ---------- valor ---------- */
-.values{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:42px}
-.value{padding:0}
-.value .ico{width:46px;height:46px;color:var(--ember);margin-bottom:.7rem}
-.value h3{font-size:1.18rem;margin-bottom:.35rem}
-.value p{color:var(--ink-soft);font-size:.96rem}
+/* ---------- modelos (de día) ---------- */
+.models{background:var(--day)}
+.ladder{list-style:none;margin:28px 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}
+.ladder a{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;color:var(--ink);padding:12px 10px;
+  border-radius:14px;border:1px solid var(--line);background:#fff;transition:border-color .15s, transform .15s}
+.ladder a:hover{border-color:var(--ember);transform:translateY(-2px)}
+.ladder .sq{display:block;width:calc(var(--s) * 1px);height:calc(var(--s) * 1px);border:2px solid var(--ember);border-radius:4px;
+  background:repeating-linear-gradient(135deg,rgba(226,73,31,.14) 0 4px,transparent 4px 9px);margin-bottom:.3rem}
+.ladder .nm{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.1}
+.ladder .m2{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+.ladder .pr{font-size:.8rem;color:var(--ink-soft);line-height:1.25}
+.ladder .pr b{display:block;font-size:.86rem;color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:400px){.ladder{gap:8px}.ladder a{padding:12px 8px}.ladder .pr b{font-size:.8rem;letter-spacing:-.01em}}
 
-/* ---------- diseños ---------- */
-.designs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
-  display:flex;flex-direction:column;box-shadow:0 18px 40px -28px rgba(22,17,13,.4)}
-.card__media{aspect-ratio:4/3;position:relative}
-.card__tag{position:absolute;top:14px;left:14px;z-index:3;background:var(--carbon);color:var(--bone);
-  font-size:.72rem;font-weight:600;letter-spacing:.04em;padding:.32rem .7rem;border-radius:999px}
-.card__body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.card__name{font-family: var(--display);font-size:1.5rem}
-.card__sub{color:var(--ember);font-weight:600;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;margin:.2rem 0 .6rem}
-.card__blurb{color:var(--ink-soft);font-size:.95rem;margin-bottom:1rem}
-.card__feats{list-style:none;padding:0;margin:0 0 1.2rem;display:flex;flex-direction:column;gap:.5rem}
-.card__feats li{font-size:.92rem;display:flex;gap:.55rem;align-items:flex-start;color:var(--ink)}
-.card__feats li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ember);margin-top:.5rem;flex:0 0 auto}
-.card__cta{margin-top:auto}
+.model{margin-top:56px;display:grid;gap:18px}
+.model__media{position:relative;margin:0 calc(var(--gut) * -1);overflow:hidden;aspect-ratio:16/10;background:#d9cdb8}
+.model__media img{width:100%;height:100%;object-fit:cover}
+.model__body{max-width:520px}
+.model__name{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.model__name h3{font-size:clamp(2rem,7vw,2.8rem)}
+.model__name span{font-weight:700;font-size:1rem;color:var(--ink-soft)}
+.model__price{margin-top:.4rem;font-size:1rem;color:var(--ink-soft)}
+.model__price b{font-family:var(--display);font-weight:600;font-size:1.75rem;color:var(--ink);letter-spacing:-.01em;margin-left:.15rem}
+.model__for{margin-top:.6rem;font-size:1.05rem}
+.model__adds{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.model__adds p{font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.chip{display:inline-block;background:var(--carbon);color:#fff;font-size:.78rem;font-weight:700;padding:.25rem .55rem;border-radius:999px}
+.model__adds ul{margin:.6rem 0 0;padding:0;list-style:none;display:grid;gap:.45rem}
+.model__adds li{display:flex;gap:.6rem;align-items:flex-start;font-size:.98rem}
+.model__adds li::before{content:"+";font-weight:700;color:var(--ember-ink);width:1ch;flex:0 0 auto}
+.model--base .model__adds li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember);margin-top:.55rem}
+.model .btn{margin-top:1.2rem}
+.incl{margin-top:64px;display:grid;gap:28px;padding:26px 22px;border-radius:20px;background:var(--bone)}
+.incl h3{font-size:1.5rem}
+.incl ul{margin:.8rem 0 0;padding:0;list-style:none;display:grid;gap:.55rem}
+.incl li{display:flex;gap:.6rem;align-items:flex-start}
+.incl li svg{flex:0 0 auto;margin-top:.15rem}
+.note{margin-top:20px;font-size:.92rem;color:var(--ink-soft);max-width:68ch}
+.share{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.share__btn,.share__opt{display:inline-flex;align-items:center;gap:.45rem;border:1.5px solid var(--line);background:transparent;
+  color:var(--ink-soft);font-weight:600;font-size:.88rem;border-radius:999px;padding:0 1rem;cursor:pointer;text-decoration:none;min-height:44px}
+.share__btn:hover,.share__opt:hover{border-color:var(--ember);color:var(--ink)}
+.share__panel{display:flex;gap:.5rem;flex-wrap:wrap}
+.share__status{font-size:.88rem;font-weight:600}
 
-/* carrusel de fotos dentro de cada card */
-.carousel{position:relative;width:100%;height:100%;overflow:hidden}
-.carousel:focus-visible{outline:3px solid var(--flame);outline-offset:-3px}
-.carousel__track{position:relative;width:100%;height:100%}
-.carousel__slide{position:absolute;inset:0;opacity:0;transition:opacity .5s ease}
-.carousel__slide.is-active{opacity:1}
-.carousel__slide img{width:100%;height:100%;object-fit:cover}
-.carousel__arrow{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;
-  background:rgba(22,17,13,.55);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
-  font-size:1.2rem;line-height:1;z-index:2;opacity:0;transition:opacity .15s ease}
-.carousel:hover .carousel__arrow,.carousel:focus-within .carousel__arrow{opacity:1}
-.carousel__arrow--prev{left:8px}
-.carousel__arrow--next{right:8px}
-.carousel__dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px;z-index:2}
-.carousel__dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);border:none;padding:0;cursor:pointer}
-.carousel__dot.is-active{background:#fff}
+/* ---------- simulador (tarde) ---------- */
+.sim__grid{margin-top:28px;display:grid;gap:22px}
+.sim__controls{display:grid;gap:16px;align-content:start}
+.sim__dims{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.sim__dims .fld,.sim__dims .fld + .fld{margin-top:0}
+.fld label,.fld .lbl{display:block;font-size:.88rem;font-weight:600;margin-bottom:.35rem}
+.fld input[type=text],.fld input[type=tel],.fld select{width:100%;min-height:48px;padding:.7rem .85rem;border-radius:12px;
+  border:1.5px solid rgba(33,27,22,.35);background:#fff;font-size:1rem}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--ember-btn);box-shadow:0 0 0 3px rgba(204,66,25,.25)}
+.unit{position:relative}
+.unit input{padding-right:2.4rem!important}
+.unit::after{content:"m";position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-weight:600;pointer-events:none}
+.err{color:#A3260B;font-size:.85rem;font-weight:600;margin-top:.35rem}
+.dark .err{color:#FFB4A1}
+.fld--err input,.fld--err select{border-color:#A3260B}
+.dark .fld--err input,.dark .fld--err select{border-color:#FFB4A1}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:4px;background:#fff;border:1.5px solid rgba(33,27,22,.2);border-radius:14px}
+.seg label{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;border-radius:10px;cursor:pointer;
+  font-weight:700;font-size:.95rem;line-height:1.15;text-align:center}
+.seg label small{font-weight:500;font-size:.75rem;color:var(--ink-soft)}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg label:has(input:checked){background:var(--carbon);color:#fff}
+.seg label:has(input:checked) small{color:var(--light-soft)}
+.seg label:has(input:focus-visible){outline:3px solid var(--ember-btn);outline-offset:2px}
+.sim__tools{display:flex;gap:10px;flex-wrap:wrap}
+.sim__stage{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px;min-width:0}
+.sim__svg{width:100%;height:auto;max-height:min(70svh,600px);touch-action:none;user-select:none;-webkit-user-select:none}
+.sim__svg .simq{cursor:grab}
+.sim__svg .simq:active{cursor:grabbing}
+.sim__svg .simq:focus{outline:none}
+.sim__svg .simq:focus-visible .simq__box{stroke:var(--ink);stroke-width:5}
+.sim__badge{position:absolute;top:16px;left:16px;background:var(--carbon);color:#fff;font-size:.75rem;font-weight:600;padding:.35rem .6rem;border-radius:999px}
+.sim__stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+.sim__stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.sim__stats dt{font-size:.78rem;color:var(--ink-soft);font-weight:600}
+.sim__stats dd{margin:0;font-family:var(--display);font-weight:600;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.sim__msg{padding:14px 16px;border-radius:14px;background:#fff;border-left:4px solid var(--ember);font-weight:600}
+.sim__msg.is-ok{border-left-color:#1B7F43}
+.sim__msg .link2{font-size:.95rem}
+.sim__fine{font-size:.88rem;color:var(--ink-soft)}
 
-/* ---------- proceso ---------- */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:42px;counter-reset:s}
-.step{position:relative;padding-top:1.2rem}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:1.1rem;
-  color:var(--ember);font-weight:600;display:block;margin-bottom:.5rem}
-.step h3{font-size:1.12rem;margin-bottom:.3rem}
-.step p{color:var(--ash);font-size:.94rem}
-.sect--brick .step p{color:var(--ink-soft)}
+/* ---------- obras ---------- */
+.works{margin-top:28px;display:grid;gap:18px;grid-template-columns:1fr}
+.work{margin:0}
+.work img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.work figcaption{margin-top:.5rem;font-weight:600}
+.work figcaption span{display:block;font-weight:500;color:var(--ink-soft);font-size:.9rem}
 
-/* ---------- prueba social ---------- */
-.proof{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-.stat b{font-family:var(--display);font-size:2.6rem;display:block;color:var(--ember);line-height:1}
-.stat span{font-size:.9rem;color:var(--ink-soft)}
-.quotes{display:flex;flex-direction:column;gap:18px}
-.quote{background:#fff;border:1px solid var(--line);border-left:3px solid var(--ember);
-  border-radius:12px;padding:18px 20px}
-.quote p{font-size:1rem;color:var(--ink)}
-.quote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.84rem;color:var(--ink-soft)}
+/* ---------- quién lo construye (dorado) ---------- */
+.who{display:grid;gap:28px;margin-top:28px}
+.arch{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start}
+.arch img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+.arch blockquote{margin:0;font-family:var(--display);font-size:1.3rem;line-height:1.3}
+.arch figcaption{margin-top:.5rem;font-weight:600}
+.arch figcaption span{display:block;font-weight:500;color:var(--ink-soft)}
+.who__text{font-size:1.06rem;max-width:46ch}
+.quotes{display:grid;gap:14px}
+.quote{margin:0;background:rgba(255,255,255,.65);border-radius:16px;padding:20px 22px}
+.quote blockquote{margin:0;font-family:var(--display);font-size:1.22rem;line-height:1.35}
+.quote figcaption{margin-top:.7rem;font-size:.92rem;color:var(--ink-soft);font-weight:600}
 
-/* ---------- formulario / conversión ---------- */
-.lead{background:var(--carbon);color:var(--bone)}
-.lead__in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.lead h2{font-size:clamp(2rem,4vw,3rem)}
-.lead__lead{color:var(--ash);margin:1rem 0 1.4rem;max-width:38ch}
-.lead__assure{list-style:none;padding:0;margin:1.6rem 0 0;display:flex;flex-direction:column;gap:.7rem}
-.lead__assure li{display:flex;gap:.6rem;align-items:center;color:var(--ash);font-size:.94rem}
-.lead__assure svg{color:var(--flame);flex:0 0 auto}
-.form{background:rgba(246,241,231,.04);border:1px solid var(--line-dark);border-radius:var(--r);padding:26px}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:.82rem;font-weight:600;margin-bottom:.35rem;color:var(--bone)}
-.field input,.field select,.field textarea{width:100%;font-family:var(--body);font-size:1rem;
-  background:rgba(22,17,13,.5);border:1px solid var(--line-dark);color:var(--bone);
-  border-radius:12px;padding:.8rem .9rem}
-.field input::placeholder,.field textarea::placeholder{color:rgba(201,191,178,.6)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--flame);
-  box-shadow:0 0 0 3px rgba(242,163,60,.25)}
-.field--err input,.field--err select{border-color:var(--ember)}
-.field .err{display:none;color:#ffb4a1;font-size:.78rem;margin-top:.3rem}
-.field--err .err{display:block}
-.form__note{font-size:.78rem;color:var(--ash);margin-top:.5rem;text-align:center}
-.form__ok{display:none;text-align:center;padding:18px 6px}
-.form__ok h3{font-size:1.5rem;margin-bottom:.4rem}
-.form__ok p{color:var(--ash);margin-bottom:1.2rem}
-.is-done .form__fields{display:none}
-.is-done .form__ok{display:block}
+/* ---------- qué pasa después (atardecer) ---------- */
+.flow{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:14px;counter-reset:f}
+.flow li{position:relative;padding:20px 20px 20px 64px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line-dark)}
+.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;
+  display:grid;place-items:center;background:var(--flame);color:var(--carbon);font-weight:700}
+.flow h3{font-size:1.3rem;color:#fff}
+.flow dl{margin:.7rem 0 0;display:grid;gap:.4rem}
+.flow dt{font-size:.8rem;font-weight:700;color:var(--flame)}
+.flow dd{margin:0 0 .2rem;color:var(--light-soft)}
 
-/* ---------- FAQ ---------- */
-.faq{max-width:780px;margin:42px auto 0}
-.qa{border-bottom:1px solid var(--line)}
-.qa summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:1.06rem;
-  display:flex;justify-content:space-between;gap:1rem;align-items:center}
+/* ---------- preguntas (anochecer) ---------- */
+.faq{margin-top:28px;max-width:820px}
+.qa{border-bottom:1px solid var(--line-dark)}
+.qa summary{cursor:pointer;list-style:none;min-height:56px;padding:14px 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;font-size:1.06rem;color:#fff}
 .qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";font-family:var(--display);color:var(--ember);font-size:1.4rem;transition:transform .2s}
+.qa summary::after{content:"+";font-family:var(--display);color:var(--flame);font-size:1.5rem;transition:transform .2s;flex:0 0 auto}
 .qa[open] summary::after{transform:rotate(45deg)}
-.qa p{padding:0 0 18px;color:var(--ink-soft)}
+.qa p{padding:0 0 18px;color:var(--light-soft);max-width:68ch}
 
-/* ---------- footer ---------- */
-.foot{background:var(--carbon-2);color:var(--ash);padding:56px 0 30px}
-.foot__in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
-.foot a{color:var(--ash);text-decoration:none}
-.foot a:hover{color:var(--bone)}
-.foot h4{font-family:var(--body);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--bone);margin:0 0 1rem}
-.foot ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.55rem;font-size:.94rem}
-.foot__by{margin-top:34px;padding-top:22px;border-top:1px solid var(--line-dark);
-  display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.82rem}
+/* ---------- agenda (de noche, junto al fuego) ---------- */
+.agenda{position:relative;overflow:hidden;padding-bottom:96px}
+.agenda .embers{height:55%}
+.agenda__in{position:relative;z-index:3;display:grid;gap:28px}
+.agenda__pitch ul{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.55rem;color:var(--light-soft)}
+.agenda__pitch li{display:flex;gap:.6rem;align-items:flex-start}
+.agenda__pitch li svg{flex:0 0 auto;margin-top:.2rem;color:var(--flame)}
+.card{background:#211912;border:1px solid var(--line-dark);border-radius:22px;padding:22px 18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.prog{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.prog li{font-size:.75rem;font-weight:600;color:var(--light-soft)}
+.prog li::before{content:"";display:block;height:4px;border-radius:4px;background:rgba(239,231,216,.2);margin-bottom:.4rem}
+.prog li.is-done::before,.prog li[aria-current="step"]::before{background:var(--flame)}
+.prog li[aria-current="step"]{color:#fff}
+.step{border:0;margin:0;padding:0;min-width:0}
+.step__title{font-size:1.55rem;color:#fff;margin-bottom:.3rem}
+.step__title:focus{outline:none}
+.step__hint{color:var(--light-soft);font-size:.95rem;margin-bottom:1rem}
+.q{margin:0 0 16px;padding:0;border:0;min-width:0}
+.q legend{font-weight:600;font-size:.95rem;margin-bottom:.5rem;padding:0;color:#fff}
+.opts{display:grid;gap:8px}
+.opts--2{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.7rem .9rem;cursor:pointer;border-radius:14px;
+  background:rgba(239,231,216,.06);border:1.5px solid rgba(239,231,216,.22);font-weight:500}
+.opt input{width:20px;height:20px;margin:0;flex:0 0 auto;accent-color:var(--ember)}
+.opt:has(input:checked){border-color:var(--flame);background:rgba(242,163,60,.12)}
+.opt:has(input:focus-visible){outline:3px solid var(--flame);outline-offset:2px}
+.opt__main{display:flex;flex-direction:column;line-height:1.25}
+.opt__main small{color:var(--light-soft);font-size:.85rem}
+.q--err .opt{border-color:#FFB4A1}
+.dark .fld input[type=text],.dark .fld input[type=tel],.dark .fld select{background:rgba(22,17,13,.6);border-color:rgba(239,231,216,.3);color:#fff}
+.dark .fld select option{color:#211B16;background:#fff}
+.dark .fld input::placeholder{color:rgba(213,200,181,.75)}
+.dark .fld input:focus,.dark .fld select:focus{border-color:var(--flame);box-shadow:0 0 0 3px rgba(242,163,60,.25)}
+.fld + .fld{margin-top:14px}
+.chipnote{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px;border-radius:12px;background:rgba(242,163,60,.12);font-size:.92rem}
+.chipnote button{margin-left:auto}
+.step__status{color:#FFB4A1;font-weight:600;font-size:.92rem;margin:4px 0 10px}
+.step__status:empty{display:none}
+.step__nav{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:18px}
+.step__nav .btn--main{flex:1}
+.step__nav .link2{padding:0 .4rem}
+.fine{font-size:.85rem;color:var(--light-soft);margin-top:10px}
+.done h3{font-size:1.7rem;color:#fff}
+.done dl{margin:16px 0;display:grid;gap:8px}
+.done dl div{display:grid;grid-template-columns:8.5rem 1fr;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--line-dark)}
+.done dt{color:var(--light-soft);font-size:.9rem}
+.done dd{margin:0;font-weight:600}
+.done p{color:var(--light-soft)}
+.done .btn{margin-top:14px}
+
+/* ---------- pie ---------- */
+.foot{background:#100C09;color:var(--light-soft);padding:48px 0 120px}
+.foot__in{display:grid;gap:28px}
+.foot a{color:var(--light);text-decoration:none}
+.foot a:hover{color:var(--flame)}
+.foot__h{font:600 .85rem/1.3 var(--body);color:#fff;margin:0 0 .8rem}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.1rem}
+.foot li a,.foot li span{display:inline-flex;align-items:center;min-height:44px}
+.foot__by{margin-top:28px;padding-top:20px;border-top:1px solid var(--line-dark);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.88rem}
 .foot__by a{color:var(--flame)}
 
-/* ---------- WhatsApp flotante ---------- */
-.wafab{position:fixed;right:18px;bottom:18px;z-index:55;background:#1faa55;color:#fff;
-  display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:none;
-  padding:.85rem 1.1rem;border-radius:999px;box-shadow:0 16px 40px -12px rgba(31,170,85,.7)}
-.wafab:hover{transform:translateY(-2px)}
-.wafab span{display:inline}
+/* ---------- barra inferior fija (celular) ---------- */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(22,17,13,.97);color:#fff;
+  transform:translateY(110%);transition:transform .25s ease;box-shadow:0 -10px 30px -12px rgba(0,0,0,.5)}
+.mbar.is-on{transform:none}
+.mbar__price{font-size:.75rem;line-height:1.2;color:var(--light-soft)}
+.mbar__price b{display:block;font-size:.95rem;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mbar .btn{min-height:46px;padding:0 .9rem;font-size:clamp(.82rem,3.6vw,.92rem)}
 
-/* ---------- modal cotizar ---------- */
-.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:18px;
-  background:rgba(12,9,6,.7);backdrop-filter:blur(4px)}
-.modal.open{display:grid}
-.modal__card{background:var(--carbon);color:var(--bone);border-radius:var(--r);max-width:520px;width:100%;
-  max-height:92vh;overflow:auto;border:1px solid var(--line-dark);box-shadow:var(--shadow)}
-.modal__head{display:flex;justify-content:space-between;align-items:center;padding:20px 22px 0}
-.modal__head h3{font-size:1.5rem}
-.modal__x{background:none;border:none;color:var(--ash);font-size:1.6rem;cursor:pointer;line-height:1}
-.modal__body{padding:14px 22px 24px}
+/* entradas suaves: solo algunos bloques, solo con JS */
+.js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease}
+.js [data-reveal].is-in{opacity:1;transform:none}
 
-
-/* ---------- responsive ---------- */
-@media (max-width:980px){
-  .hero__in{grid-template-columns:1fr;gap:30px}
-  .hero__media{order:-1}
-  .values,.steps{grid-template-columns:1fr 1fr}
-  .designs{grid-template-columns:1fr}
-  .proof,.lead__in,.foot__in{grid-template-columns:1fr}
-  .nav{display:none}
-  .head .btn{display:none}
+/* ---------- desde 600px ---------- */
+@media (min-width:600px){
+  :root{--gut:28px}
+  .trust ul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px}
+  .ladder{gap:16px}
+  .ladder a{padding:16px}
+  .ladder .pr b{font-size:1rem;white-space:nowrap}
+  .incl{grid-template-columns:1fr 1fr;padding:34px}
+  .works{grid-template-columns:1fr 1fr}
+  .card{padding:28px}
+  .foot__in{grid-template-columns:1.4fr 1fr 1fr}
 }
-@media (max-width:560px){
-  .sect{padding:62px 0}
-  .values,.steps,.stats{grid-template-columns:1fr}
-  .wafab span{display:none}
-  .hero__trust{gap:1.1rem}
+/* ---------- desde 960px ---------- */
+@media (min-width:960px){
+  :root{--head:68px}
+  .sect{padding:104px 0}
+  .nav{display:flex}
+  .head .btn{display:inline-flex}
+  .hero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);min-height:min(calc(100svh - var(--head) - 54px),800px)}
+  .hero__copy{grid-column:1;grid-row:1;align-self:center;padding:48px 40px 48px max(var(--gut), calc((100vw - var(--wrap)) / 2 + var(--gut)))}
+  .hero__media{grid-column:2;grid-row:1;height:auto;min-height:540px}
+  .hero__media img,.hero__media video{object-position:30% 55%}
+  .hero h1{font-size:clamp(3rem,5.2vw,4.7rem)}
+  .hero__what{font-size:1.12rem;margin-top:1.1rem}
+  .hero__price{font-size:1.08rem;margin-top:1.1rem}
+  .hero__price b{font-size:1.8rem}
+  .hero__actions{flex-direction:row;align-items:center;gap:1.4rem;margin-top:1.4rem}
+  .hero__actions .link2{align-self:auto}
+  .tag3d{top:18px;right:18px}
+  .trust ul{font-size:.95rem;padding:16px var(--gut)}
+  .model{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;margin-top:84px}
+  .model:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .model:nth-of-type(even) .model__media{order:2}
+  .model__media{margin:0;border-radius:18px;aspect-ratio:3/2}
+  .ladder{max-width:760px}
+  .sim__grid{grid-template-columns:minmax(300px,4fr) minmax(0,7fr);grid-template-rows:auto 1fr;gap:22px 36px;align-items:start}
+  .sim__stage{grid-column:2;grid-row:1 / span 2}
+  .works{grid-template-columns:repeat(3,1fr)}
+  .who{grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+  .flow{grid-template-columns:repeat(4,1fr)}
+  .flow li{padding:64px 20px 22px}
+  .agenda__in{grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+  .mbar{display:none}
+  .foot{padding-bottom:48px}
 }
 @media (prefers-reduced-motion:reduce){
-  *{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .embers{display:none}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .btn,.ladder a,.mbar,.head{transition:none}
 }
-
-/* ---------- galería de obras ---------- */
-.obras__cta{margin-top:30px;display:flex;gap:.7rem;flex-wrap:wrap}
-.obras__cta .btn svg{width:20px;height:20px}
-.galeria-wrap{margin-top:46px}
-.galeria-wrap[hidden]{display:none}
-.galeria__filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:22px}
-.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
-  font-family:var(--body);font-weight:600;font-size:.86rem;border-radius:999px;
-  padding:.5rem 1rem;cursor:pointer;transition:all .15s ease}
-.chip:hover{border-color:var(--ember);color:var(--ink)}
-.chip.is-on{background:var(--carbon);color:var(--bone);border-color:var(--carbon)}
-.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gitem{position:relative;border:none;padding:0;margin:0;cursor:pointer;border-radius:14px;
-  overflow:hidden;aspect-ratio:4/3;background:var(--bone-2);box-shadow:0 14px 34px -24px rgba(22,17,13,.5);
-  transition:transform .2s ease, box-shadow .2s ease}
-.gitem:hover{transform:translateY(-3px);box-shadow:0 22px 44px -22px rgba(22,17,13,.55)}
-.gitem img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.gitem:hover img{transform:scale(1.05)}
-.gitem__tag{position:absolute;top:10px;left:10px;background:rgba(22,17,13,.78);color:var(--bone);
-  font-size:.7rem;font-weight:600;letter-spacing:.03em;padding:.28rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
-.gitem__zoom{position:absolute;bottom:10px;right:10px;width:34px;height:34px;border-radius:50%;
-  display:grid;place-items:center;background:linear-gradient(180deg,var(--flame),var(--ember));color:#fff;
-  opacity:0;transform:scale(.8);transition:all .2s ease;box-shadow:0 6px 16px -4px rgba(226,73,31,.6)}
-.gitem:hover .gitem__zoom{opacity:1;transform:scale(1)}
-.galeria__empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);font-size:.95rem;
-  border:1.5px dashed var(--line);border-radius:var(--r);padding:34px}
-@media (max-width:760px){.galeria{grid-template-columns:repeat(2,1fr);gap:12px}}
-@media (max-width:430px){.galeria{grid-template-columns:1fr}}
-
-/* ---------- lightbox (visor de fotos) ---------- */
-.lightbox{position:fixed;inset:0;z-index:90;display:none;place-items:center;
-  background:rgba(10,7,5,.92);backdrop-filter:blur(6px);padding:24px}
-.lightbox.open{display:grid}
-.lightbox__img{max-width:92vw;max-height:84vh;border-radius:12px;
-  box-shadow:0 30px 80px -20px rgba(0,0,0,.7);object-fit:contain}
-.lightbox__caption{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);
-  color:var(--bone);font-size:.9rem;background:rgba(22,17,13,.6);padding:.45rem 1rem;border-radius:999px;max-width:88vw;text-align:center}
-.lightbox__x{position:absolute;top:18px;right:22px;background:none;border:none;color:var(--bone);
-  font-size:2.2rem;line-height:1;cursor:pointer;opacity:.85}
-.lightbox__x:hover{opacity:1}
-.lightbox__nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(246,241,231,.12);
-  border:1px solid var(--line-dark);color:var(--bone);width:50px;height:50px;border-radius:50%;
-  font-size:2rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .15s}
-.lightbox__nav:hover{background:rgba(246,241,231,.24)}
-.lightbox__prev{left:18px}
-.lightbox__next{right:18px}
-@media (max-width:560px){.lightbox__nav{width:42px;height:42px;font-size:1.6rem}.lightbox__prev{left:8px}.lightbox__next{right:8px}}
 </style>
 
-<!-- Datos estructurados schema.org -->
+<!-- Datos estructurados schema.org
+     OJO: los precios minPrice duplican CONFIG.designs[].priceFromGs (JSON no admite comentarios).
+     Si cambiás un precio en CONFIG, cambialo también acá. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "GeneralContractor",
-  "name": "miquincho.com.py — Hause arquitectura + construcción",
-  "url": "https://miquincho.com.py/",
-  "image": "https://miquincho.com.py/imagenes/og-cover.jpg",
-  "telephone": "+595972827903",
-  "email": "info@miquincho.com.py",
-  "areaServed": {
-    "@type": "Place",
-    "name": "Asunción, Paraguay"
-  },
-  "description": "Tres diseños de quincho con parrilla llave en mano en Asunción y alrededores. Diseño y obra por Hause.",
-  "priceRange": "$$"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.miquincho.com.py/#website",
+      "name": "Miquincho",
+      "alternateName": "miquincho.com.py",
+      "url": "https://www.miquincho.com.py/",
+      "inLanguage": "es-PY",
+      "publisher": { "@id": "https://www.miquincho.com.py/#empresa" }
+    },
+    {
+      "@type": "GeneralContractor",
+      "@id": "https://www.miquincho.com.py/#empresa",
+      "name": "Miquincho",
+      "url": "https://www.miquincho.com.py/",
+      "logo": "https://www.miquincho.com.py/imagenes/favicon-512x512.png",
+      "image": "https://www.miquincho.com.py/imagenes/og-miquincho-v2.jpg",
+      "telephone": "+595972827903",
+      "email": "info@miquincho.com.py",
+      "description": "Quinchos con parrilla llave en mano en Asunción y el Departamento Central. Diseño y obra de Hause Arquitectura + Construcción, con visita sin costo y precio cerrado por escrito.",
+      "areaServed": [
+        { "@type": "City", "name": "Asunción", "containedInPlace": { "@type": "Country", "name": "Paraguay" } },
+        { "@type": "AdministrativeArea", "name": "Departamento Central", "containedInPlace": { "@type": "Country", "name": "Paraguay" } }
+      ],
+      "sameAs": ["https://www.instagram.com/miquincho_py/"],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Hause Arquitectura + Construcción",
+        "url": "https://www.hause.com.py"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.miquincho.com.py/#quinchos",
+      "name": "Quinchos con parrilla llave en mano",
+      "serviceType": "Diseño y construcción de quinchos",
+      "provider": { "@id": "https://www.miquincho.com.py/#empresa" },
+      "areaServed": [
+        { "@type": "City", "name": "Asunción" },
+        { "@type": "AdministrativeArea", "name": "Departamento Central" }
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Quincho Esencial (18 m²)",
+          "url": "https://www.miquincho.com.py/#modelo-esencial",
+          "priceCurrency": "PYG",
+          "priceSpecification": { "@type": "PriceSpecification", "minPrice": 48000000, "priceCurrency": "PYG" }
+        },
+        {
+          "@type": "Offer",
+          "name": "Quincho Pro (30 m²)",
+          "url": "https://www.miquincho.com.py/#modelo-pro",
+          "priceCurrency": "PYG",
+          "priceSpecification": { "@type": "PriceSpecification", "minPrice": 84000000, "priceCurrency": "PYG" }
+        },
+        {
+          "@type": "Offer",
+          "name": "Quincho Elite (42 m²)",
+          "url": "https://www.miquincho.com.py/#modelo-elite",
+          "priceCurrency": "PYG",
+          "priceSpecification": { "@type": "PriceSpecification", "minPrice": 135000000, "priceCurrency": "PYG" }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
 <body>
+<a class="skip" href="#modelos">Saltar a modelos y precios</a>
 
-<!-- ===================== BARRA PROMO ===================== -->
-<div class="promobar" id="promobar" hidden></div>
-
-<!-- ===================== HEADER ===================== -->
-<header class="head">
+<header class="head" id="head">
   <div class="wrap head__in">
-    <a class="brand" href="#top" aria-label="quincho.com.py — inicio">
-      <span class="brand__mark" aria-hidden="true">
-        <!-- Logo: hereda las 3 barras de Hause, reinterpretadas como quincho (techo + postes + llama) -->
-        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M4 16 L20 6 L36 16 Z" fill="currentColor"/>
-          <rect x="9"  y="18" width="5" height="16" fill="currentColor"/>
-          <rect x="26" y="18" width="5" height="16" fill="currentColor"/>
-          <rect x="18" y="14" width="4" height="20" fill="currentColor"/>
-          <path d="M20 8 C22 11 21.5 12.5 20 14 C18.5 12.5 18 11 20 8 Z" fill="#16110D"/>
-        </svg>
-      </span>
-      <span class="brand__txt">
-        <span class="brand__name">MIquincho</span>
-        <span class="brand__tag">Mejores espacios para disfrutar</span>
-      </span>
+    <a class="brand" href="#top" aria-label="Miquincho, inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16 L20 6 L36 16 Z" fill="currentColor"/><rect x="9" y="18" width="5" height="16" fill="currentColor"/><rect x="26" y="18" width="5" height="16" fill="currentColor"/><rect x="18" y="14" width="4" height="20" fill="currentColor"/></svg>
+      <b>Miquincho</b>
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#disenos">Diseños</a>
-      <a href="#proceso">Cómo trabajamos</a>
-      <a href="#obras">Obras</a>
-      <a href="#faq">Preguntas</a>
+      <a href="#modelos">Modelos y precios</a>
+      <a href="#patio">¿Entra en tu patio?</a>
+      <a href="#como-sigue">Cómo sigue</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn btn--ember" href="#cotizar" data-cta="header">Pedí tu cotización</a>
+    <a class="btn btn--main" href="#agenda" data-cta="header">Agendar visita sin costo</a>
   </div>
 </header>
 
-<!-- ===================== HERO ===================== -->
-<section class="hero" id="top">
-  <div class="hero__glow" aria-hidden="true"></div>
-  <div class="wrap hero__in">
-    <div>
-      <span class="eyebrow">Quinchos llave en mano</span>
-      <h1>El fin de semana<br>empieza en tu <em>quincho</em>.</h1>
-      <p class="hero__lead">Tres diseños listos para construir. Proyecto y construcción de un solo equipo. Vos elegís el estilo; nosotros te lo entregamos terminado.</p>
-      <div class="hero__cta">
-        <a class="btn btn--ember" href="#disenos" data-cta="hero">Ver los 3 diseños</a>
-        <a class="btn btn--ghost" href="#cotizar" data-cta="hero_ver">Diseñá tu quincho</a>
-      </div>
-      <div class="hero__trust">
-        <div><b>+15</b><span>años construyendo</span></div>
-        <div><b>3</b><span>diseños a elegir</span></div>
-        <div><b>1</b><span>equipo: diseño + obra</span></div>
-      </div>
+<main id="top">
+<!-- ===================== HERO (de día) ===================== -->
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <figure class="hero__media" id="heroMedia">
+    <!-- Imagen configurable en CONFIG.hero. Preparada para un video corto (CONFIG.hero.video). -->
+    <img id="heroImg"
+         src="imagenes/web/hero-pro-1280.webp"
+         srcset="imagenes/web/hero-pro-640.webp 640w, imagenes/web/hero-pro-960.webp 960w, imagenes/web/hero-pro-1280.webp 1280w, imagenes/web/hero-pro-1920.webp 1920w, imagenes/web/hero-pro-2560.webp 2560w"
+         sizes="(min-width: 960px) 55vw, 100vw"
+         width="2560" height="1431" fetchpriority="high" decoding="async"
+         alt="Diseño 3D del modelo Pro: parrilla con leñero, isla de mármol con frente de listones de madera y comedor abierto al jardín" />
+    <figcaption class="tag3d" id="heroTag">Diseño 3D · Modelo Pro</figcaption>
+    <div class="embers" aria-hidden="true">
+      <i style="left:22%;--d:6.5s;--t:0s;--x:14px"></i><i style="left:30%;--d:7.5s;--t:1.8s;--x:-10px"></i>
+      <i style="left:38%;--d:6s;--t:3.2s;--x:8px"></i><i style="left:26%;--d:8s;--t:4.6s;--x:-6px"></i>
+      <i style="left:34%;--d:7s;--t:2.4s;--x:12px"></i><i style="left:42%;--d:8.5s;--t:5.5s;--x:-12px"></i>
     </div>
-    <div class="hero__media">
-      <!-- Reemplazá por tu render principal: CONFIG.heroImage -->
-      <div class="slot" id="heroSlot">
-        <div>
-          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 13 L12 4 L21 13"/><path d="M5 13v7h14v-7"/><path d="M9 20v-4h6v4"/></svg>
-          <small>Tu render del hero va acá</small>
+  </figure>
+  <div class="hero__copy">
+    <h1 id="heroTitle">El asado del domingo, en <em>tu propio patio.</em></h1>
+    <p class="hero__what">Quinchos llave en mano en Asunción y Central. Diseño y obra de Hause, con precio cerrado por escrito.</p>
+    <!-- Precio de respaldo sin JS: el JS lo escribe desde CONFIG (precio más bajo). -->
+    <p class="hero__price">Desde <b data-price-min>Gs. 48.000.000</b>, llave en mano</p>
+    <div class="hero__actions" id="heroActions">
+      <a class="btn btn--main" href="#agenda" data-cta="hero">Agendar visita sin costo</a>
+      <a class="link2" href="#modelos">Ver modelos y precios</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust" aria-label="Por qué confiar">
+  <ul>
+    <li>Más de 20 quinchos construidos</li>
+    <li>Más de 15 años construyendo</li>
+    <li>Precio cerrado por escrito</li>
+    <li>Visita sin costo</li>
+  </ul>
+</div>
+
+<!-- ===================== MODELOS Y PRECIOS (de día) =====================
+     Textos e imágenes se editan acá (Google y las vistas previas los leen sin JS).
+     Precios: CONFIG.designs[].priceFromGs. El valor escrito en data-price-from es el respaldo sin JS. -->
+<section class="sect models" id="modelos" aria-labelledby="modelosTitle">
+  <div class="wrap">
+    <h2 class="h2" id="modelosTitle">Tres tamaños, un precio de partida claro.</h2>
+    <p class="lead">Elegí por el espacio que tenés y por cómo lo vas a usar. Cualquiera se adapta a tu patio.</p>
+
+    <!-- Escalera: el lado del cuadrado es proporcional a √m² -->
+    <ol class="ladder" aria-label="Comparación rápida de los tres modelos">
+      <li><a href="#modelo-esencial"><span class="sq" style="--s:42" aria-hidden="true"></span><span class="nm">Esencial</span><span class="m2">18 m²</span><span class="pr">desde <b data-price-from="esencial">Gs. 48.000.000</b></span></a></li>
+      <li><a href="#modelo-pro"><span class="sq" style="--s:54" aria-hidden="true"></span><span class="nm">Pro</span><span class="m2">30 m²</span><span class="pr">desde <b data-price-from="pro">Gs. 84.000.000</b></span></a></li>
+      <li><a href="#modelo-elite"><span class="sq" style="--s:64" aria-hidden="true"></span><span class="nm">Elite</span><span class="m2">42 m²</span><span class="pr">desde <b data-price-from="elite">Gs. 135.000.000</b></span></a></li>
+    </ol>
+
+    <article class="model model--base" id="modelo-esencial" data-design="esencial" aria-labelledby="t-esencial" data-reveal>
+      <figure class="model__media">
+        <img src="imagenes/web/modelo-esencial-800.webp"
+             srcset="imagenes/web/modelo-esencial-480.webp 480w, imagenes/web/modelo-esencial-800.webp 800w, imagenes/web/modelo-esencial-1200.webp 1200w"
+             sizes="(min-width: 960px) 680px, 100vw" width="1200" height="655" loading="lazy" decoding="async"
+             alt="Diseño 3D del modelo Esencial: estructura metálica negra, parrilla revestida en piedra gris y mesa de madera junto al jardín" />
+        <figcaption class="tag3d">Diseño 3D</figcaption>
+      </figure>
+      <div class="model__body">
+        <div class="model__name"><h3 id="t-esencial">Esencial</h3><span>18 m²</span></div>
+        <p class="model__price">Desde <b data-price-from="esencial">Gs. 48.000.000</b></p>
+        <p class="model__for">Para el asado en familia, con todo lo necesario y sin ocupar medio patio.</p>
+        <div class="model__adds">
+          <p>Lo que trae</p>
+          <ul>
+            <li>Cubierta metálica con aislación</li>
+            <li>Piso de porcelanato</li>
+            <li>Parrilla de mampostería revestida</li>
+            <li>Mesada de granito</li>
+          </ul>
         </div>
+        <a class="btn btn--main" href="#agenda" data-pick="esencial">Agendar visita sin costo<span class="sr-only"> con el modelo Esencial</span></a>
       </div>
+    </article>
+
+    <article class="model" id="modelo-pro" data-design="pro" aria-labelledby="t-pro" data-reveal>
+      <figure class="model__media">
+        <img src="imagenes/web/modelo-pro-800.webp"
+             srcset="imagenes/web/modelo-pro-480.webp 480w, imagenes/web/modelo-pro-800.webp 800w, imagenes/web/modelo-pro-1200.webp 1200w"
+             sizes="(min-width: 960px) 680px, 100vw" width="1200" height="671" loading="lazy" decoding="async"
+             alt="Diseño 3D del modelo Pro: cocina con isla de mármol, comedor y living bajo una losa, abiertos a un jardín con palmeras" />
+        <figcaption class="tag3d">Diseño 3D</figcaption>
+      </figure>
+      <div class="model__body">
+        <div class="model__name"><h3 id="t-pro">Pro</h3><span>30 m²</span></div>
+        <p class="model__price">Desde <b data-price-from="pro">Gs. 84.000.000</b></p>
+        <p class="model__for">Para los que reciben seguido: lugar para la mesa grande y una barra para charlar mientras se hace el asado.</p>
+        <div class="model__adds">
+          <p>Suma al Esencial <span class="chip">+12 m²</span></p>
+          <ul>
+            <li>Barra, y mesada de mármol o granito</li>
+            <li>Cielo raso de PVC blanco</li>
+            <li>Piso de porcelanato símil madera</li>
+          </ul>
+        </div>
+        <a class="btn btn--main" href="#agenda" data-pick="pro">Agendar visita sin costo<span class="sr-only"> con el modelo Pro</span></a>
+      </div>
+    </article>
+
+    <article class="model" id="modelo-elite" data-design="elite" aria-labelledby="t-elite" data-reveal>
+      <figure class="model__media">
+        <img src="imagenes/web/modelo-elite-800.webp"
+             srcset="imagenes/web/modelo-elite-480.webp 480w, imagenes/web/modelo-elite-800.webp 800w, imagenes/web/modelo-elite-1200.webp 1200w"
+             sizes="(min-width: 960px) 680px, 100vw" width="1200" height="655" loading="lazy" decoding="async"
+             alt="Diseño 3D del modelo Elite: volumen de techo plano con parrilla de acero inoxidable, isla, comedor y living frente al césped" />
+        <figcaption class="tag3d">Diseño 3D</figcaption>
+      </figure>
+      <div class="model__body">
+        <div class="model__name"><h3 id="t-elite">Elite</h3><span>42 m²</span></div>
+        <p class="model__price">Desde <b data-price-from="elite">Gs. 135.000.000</b></p>
+        <p class="model__for">Para usarlo como un living afuera, con las mejores terminaciones de los tres.</p>
+        <div class="model__adds">
+          <p>Suma al Pro <span class="chip">+12 m²</span></p>
+          <ul>
+            <li>Parrilla revestida en acero inoxidable</li>
+            <li>Barra y mesada de mármol</li>
+            <li>Cielo raso de PVC símil madera</li>
+          </ul>
+        </div>
+        <a class="btn btn--main" href="#agenda" data-pick="elite">Agendar visita sin costo<span class="sr-only"> con el modelo Elite</span></a>
+      </div>
+    </article>
+
+    <div class="incl">
+      <div>
+        <h3>Qué incluye</h3>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8360F" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Visita y medición sin costo en Asunción y alrededores</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8360F" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Diseño adaptado a tu patio</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8360F" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Precio cerrado por escrito antes de empezar</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8360F" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Obra llave en mano, coordinada por un solo equipo</li>
+        </ul>
+      </div>
+      <!-- Se muestra solo cuando CONFIG.notIncluded tiene ítems confirmados -->
+      <div id="notIncluded" hidden>
+        <h3>Qué no incluye</h3>
+        <ul id="notIncludedList"></ul>
+      </div>
+    </div>
+    <p class="note">Precio de referencia. El valor final depende del terreno y las terminaciones, y te lo damos cerrado y por escrito después de la visita.</p>
+
+    <!-- Compartir (solo con JS) -->
+    <div class="share" id="share" hidden>
+      <button class="share__btn" id="shareBtn" type="button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+        Compartir
+      </button>
+      <div class="share__panel" id="sharePanel" hidden>
+        <a class="share__opt" id="shareWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="share__opt" id="shareCopy" type="button">Copiar enlace</button>
+      </div>
+      <p class="share__status" id="shareStatus" role="status" aria-live="polite"></p>
     </div>
   </div>
 </section>
 
-<!-- ===================== VALOR ===================== -->
-<section class="sect sect--brick">
+<!-- ===================== SIMULADOR (tarde) ===================== -->
+<section class="sect t-afternoon" id="patio" aria-labelledby="patioTitle">
   <div class="wrap">
-    <span class="eyebrow">Por qué con nosotros</span>
-    <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem);margin-top:.5rem;max-width:18ch">Porque vos y tu familia se merecen lo mejor.</h2>
-    <div class="values">
-      <div class="value">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v6M8 22h8M10 22c0-4 4-4 4-8a3 3 0 0 0-6 0"/></svg>
-        <h3>Personalización</h3>
-        <p>Diseñamos y construimos de acuerdo a tus necesidades.</p>
+    <h2 class="h2" id="patioTitle">¿Entra en tu patio?</h2>
+    <p class="lead">Poné el ancho y el fondo de tu patio y mirá el quincho dibujado a escala. Movelo, giralo y probá los tres tamaños.</p>
+    <noscript><p class="lead"><b>El simulador necesita JavaScript.</b> Si querés, mandanos las medidas por WhatsApp desde el pie de la página.</p></noscript>
+
+    <div class="sim__grid" id="sim" hidden>
+      <div class="sim__controls">
+        <div class="sim__dims">
+          <div class="fld" data-sim="w">
+            <label for="simW">Ancho del patio</label>
+            <div class="unit"><input id="simW" type="text" inputmode="decimal" autocomplete="off" placeholder="Ej: 8" aria-describedby="simWerr" /></div>
+            <p class="err" id="simWerr" hidden>Poné un número entre 2 y 200.</p>
+          </div>
+          <div class="fld" data-sim="d">
+            <label for="simD">Fondo del patio</label>
+            <div class="unit"><input id="simD" type="text" inputmode="decimal" autocomplete="off" placeholder="Ej: 12" aria-describedby="simDerr" /></div>
+            <p class="err" id="simDerr" hidden>Poné un número entre 2 y 200.</p>
+          </div>
+        </div>
+        <fieldset class="fld" style="border:0;margin:0;padding:0;min-width:0">
+          <legend class="lbl">Tamaño del quincho</legend>
+          <div class="seg" id="simModels"><!-- se completa desde CONFIG --></div>
+        </fieldset>
       </div>
-      <div class="value">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
-        <h3>Diseño + obra juntos</h3>
-        <p>Quien diseña, construye. Sin intermediarios, sin "eso no estaba en el plano".</p>
+      <div class="sim__stage">
+        <span class="sim__badge" id="simBadge" hidden>Ejemplo: patio de 8 × 12 m</span>
+        <svg class="sim__svg" id="simSvg" role="img" aria-labelledby="simSvgTitle simSvgDesc">
+          <title id="simSvgTitle">Plano del patio con el quincho</title>
+          <desc id="simSvgDesc"></desc>
+        </svg>
+        <p class="sr-only" id="simLive" aria-live="polite"></p>
+        <p class="sim__fine" style="padding:6px 6px 2px">Arrastrá el quincho para moverlo. Con teclado: tabulá hasta el quincho, usá las flechas para moverlo y la tecla G para girarlo.</p>
       </div>
-      <div class="value">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
-        <h3>Precio cerrado</h3>
-        <p>Presupuesto por escrito antes de empezar. Vos sabés cuánto, y cuándo, desde el día uno.</p>
-      </div>
-      <div class="value">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9"/><path d="M3 15h18l-2 5H5z"/></svg>
-        <h3>Llave en mano</h3>
-        <p>De los planos a la realidad. Coordinamos todo y te lo entregamos terminado.</p>
+      <div class="sim__controls sim__result">
+        <div class="sim__tools">
+          <button class="btn btn--ghost" type="button" id="simRotate" style="min-height:44px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+            Girar
+          </button>
+          <button class="link2" type="button" id="simCenter">Centrar</button>
+        </div>
+        <dl class="sim__stats">
+          <div><dt>Tu patio</dt><dd id="statPatio">—</dd></div>
+          <div><dt>Ocupa</dt><dd id="statQ">—</dd></div>
+          <div><dt>Queda libre</dt><dd id="statFree">—</dd></div>
+        </dl>
+        <div class="sim__msg" id="simMsg" role="status" aria-live="polite"></div>
+        <p class="sim__fine">Es una guía. Los retiros y las medidas exactas se verifican en la visita. <span id="simProp" hidden>Proporción orientativa: usamos un rectángulo 3:2 con la superficie de cada modelo.</span></p>
+        <button class="btn btn--main btn--block" type="button" id="simGo">Agendar visita con estas medidas</button>
       </div>
     </div>
   </div>
 </section>
 
-<div class="grate" aria-hidden="true"></div>
-
-<!-- ===================== DISEÑOS ===================== -->
-<section class="sect" id="disenos">
+<!-- ===================== OBRAS REALES (se muestra con 3 o más en CONFIG.works) ===================== -->
+<section class="sect t-afternoon" id="obras" aria-labelledby="obrasTitle" hidden style="background:var(--afternoon)">
   <div class="wrap">
-    <span class="eyebrow">Elegí tu estilo</span>
-    <h2 style="font-size:clamp(2rem,4vw,3rem);margin-top:.5rem">Tres quinchos, tres maneras de juntarse.</h2>
-    <p style="color:var(--ink-soft);margin-top:.6rem;max-width:52ch">Cada diseño es un punto de partida. Lo adaptamos a tu terreno, tu presupuesto y el tamaño adecuado para vos.</p>
-    <div class="designs" id="designs"><!-- render dinámico desde CONFIG --></div>
+    <h2 class="h2" id="obrasTitle">Quinchos que construimos</h2>
+    <p class="lead">Obras terminadas, con su barrio, superficie y año.</p>
+    <div class="works" id="worksGrid"></div>
   </div>
 </section>
 
-<!-- ===================== PROCESO ===================== -->
-<section class="sect sect--dark" id="proceso">
+<!-- ===================== QUIÉN LO CONSTRUYE (dorado) ===================== -->
+<section class="sect t-golden" id="quien" aria-labelledby="quienTitle">
   <div class="wrap">
-    <span class="eyebrow">Cómo trabajamos</span>
-    <h2 style="font-size:clamp(2rem,4vw,3rem);margin-top:.5rem;color:var(--bone)">De la idea al primer asado, en cuatro pasos.</h2>
-    <div class="steps">
-      <div class="step"><h3>Charlamos</h3><p>Nos contás dónde, para cuántos y qué estilo te gusta. Visita y medición sin costo.</p></div>
-      <div class="step"><h3>Elegimos el diseño</h3><p>Adaptado a tu espacio y a tu estilo. Lo vemos juntos antes de seguir.</p></div>
-      <div class="step"><h3>Presupuestamos</h3><p>Precio cerrado por escrito, con plazos y forma de pago claros.</p></div>
-      <div class="step"><h3>Construimos</h3><p>Obra coordinada por nuestro equipo y entrega lista para empezar a disfrutar.</p></div>
+    <h2 class="h2" id="quienTitle">Quién lo construye</h2>
+    <div class="who">
+      <div>
+        <!-- Se muestra cuando CONFIG.architect tiene nombre, foto y frase -->
+        <figure class="arch" id="arch" hidden>
+          <img id="archPhoto" src="" alt="" width="96" height="96" loading="lazy" decoding="async" />
+          <div>
+            <blockquote id="archQuote"></blockquote>
+            <figcaption><span id="archName"></span><span id="archRole"></span></figcaption>
+          </div>
+        </figure>
+        <p class="who__text" id="whoText">Hause Arquitectura + Construcción, dirigida por una arquitecta. Más de 15 años en construcción y más de 20 quinchos construidos. El mismo equipo diseña y construye, así lo que firmás es lo que se hace.</p>
+      </div>
+      <div class="quotes" data-reveal>
+        <figure class="quote">
+          <blockquote>"Quedamos realmente sorprendidos con el resultado. Hoy disfrutamos del quincho que siempre soñamos."</blockquote>
+          <figcaption>— Familia González. Cliente de Asunción, Paraguay</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>"La obra se entregó en tiempo, forma y presupuesto. Quincho y piscina impecables."</blockquote>
+          <figcaption>— Cliente Fernando de la Mora, Paraguay</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== PRUEBA SOCIAL ===================== -->
-<section class="sect sect--brick" id="obras">
-  <div class="wrap proof">
-    <div>
-      <span class="eyebrow">Trayectoria</span>
-      <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem);margin:.5rem 0 1.4rem;max-width:14ch">Obras entregadas, clientes satisfechos.</h2>
-      <div class="stats">
-        <div class="stat"><b>+15</b><span>años en arquitectura y construcción</span></div>
-        <div class="stat"><b>100%</b><span>diseño y obra de nuestro equipo</span></div>
-        <div class="stat"><b>Gs</b><span>presupuesto cerrado por escrito</span></div>
-        <div class="stat"><b>Central,PY</b><span>Central y Alrededores</span></div>
-      </div>
-      <div class="obras__cta">
-        <button class="btn btn--ember" id="galeriaToggle" type="button" aria-expanded="false" aria-controls="galeriaWrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3.5"/></svg>
-          <span id="galeriaToggleTxt">Fotos</span>
-        </button>
-      </div>
-    </div>
-    <div class="quotes">
-      <figure class="quote"><p>"Quedamos realmente sorprendidos con el resultado. Hoy disfrutamos del quincho que siempre soñamos."</p><cite>— Familia González. Cliente de Asunción, Paraguay *</cite></figure>
-      <figure class="quote"><p>"La obra se entregó en tiempo, forma y presupuesto. Quincho y piscina impecables."</p><cite>— Cliente Fernando de la Mora, Paraguay *</cite></figure>
-      <!-- <p style="font-size:.74rem;color:var(--ink-soft)">* Testimonios de muestra — reemplazá por reseñas reales de tus clientes.</p> -->
-    </div>
-  </div>
-
-  <!-- Galería de fotos (se muestra al apretar "Fotos") -->
-  <div class="wrap galeria-wrap" id="galeriaWrap" hidden>
-    <div class="galeria__filters" id="galeriaFilters"></div>
-    <div class="galeria" id="galeria"></div>
+<!-- ===================== QUÉ PASA DESPUÉS (atardecer) ===================== -->
+<section class="sect t-dusk dark" id="como-sigue" data-tone="dark" aria-labelledby="sigueTitle">
+  <div class="wrap">
+    <h2 class="h2" id="sigueTitle" style="color:#fff">Qué pasa después de agendar</h2>
+    <ol class="flow" data-reveal>
+      <li>
+        <h3>Te escribimos para confirmar</h3>
+        <dl><dt>Vos</dt><dd>Elegís el día y si te queda mejor a la mañana o a la tarde.</dd>
+            <dt>Nosotros</dt><dd>Te escribimos por WhatsApp para confirmar la visita.</dd></dl>
+      </li>
+      <li>
+        <h3>Visitamos y medimos</h3>
+        <dl><dt>Vos</dt><dd>Nos mostrás el patio y nos contás cómo lo querés usar.</dd>
+            <dt>Nosotros</dt><dd>Medimos y vemos el terreno, sin costo.</dd></dl>
+      </li>
+      <li>
+        <h3>Recibís diseño y precio cerrado</h3>
+        <dl><dt>Vos</dt><dd>Revisás el diseño, pedís cambios y decidís.</dd>
+            <dt>Nosotros</dt><dd>Te pasamos el diseño adaptado a tu patio y el precio cerrado por escrito.</dd></dl>
+      </li>
+      <li>
+        <h3>Construimos</h3>
+        <dl><dt>Vos</dt><dd>Aprobás y pagás por etapas, según el avance de obra.</dd>
+            <dt>Nosotros</dt><dd>Construimos y te entregamos el quincho terminado.</dd></dl>
+      </li>
+    </ol>
   </div>
 </section>
 
-<div class="grate" aria-hidden="true"></div>
+<!-- ===================== PREGUNTAS (anochecer) ===================== -->
+<section class="sect t-evening dark" id="preguntas" data-tone="dark" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <h2 class="h2" id="faqTitle" style="color:#fff">Lo que todos preguntan antes de empezar</h2>
+    <div class="faq">
+      <details class="qa"><summary>¿Cuánto cuesta un quincho?</summary><p>Tenemos tres modelos con precio de referencia: Esencial (18 m²) desde <span data-price-from="esencial">Gs. 48.000.000</span>, Pro (30 m²) desde <span data-price-from="pro">Gs. 84.000.000</span> y Elite (42 m²) desde <span data-price-from="elite">Gs. 135.000.000</span>. Son precios llave en mano.</p></details>
+      <details class="qa"><summary>¿Qué puede cambiar el precio?</summary><p>El terreno y las terminaciones que elijas. Por eso primero visitamos y medimos, y recién ahí te damos el precio cerrado y por escrito, antes de empezar.</p></details>
+      <details class="qa"><summary>¿Cuánto tarda la obra?</summary><p>Varía según el diseño y el clima, pero te damos un plazo cerrado en el presupuesto y lo respetamos. Lo coordinamos para no dejarte la obra abierta más de lo necesario.</p></details>
+      <details class="qa"><summary>¿Cómo se paga?</summary><p>Coordinamos la forma de pago en etapas según el avance de obra. Contanos tu caso y vemos cómo acomodarlo.</p></details>
+      <details class="qa"><summary>¿Puedo cambiar el diseño?</summary><p>Sí. Cada uno de los tres estilos es un punto de partida. Lo adaptamos a tu terreno, al tamaño y a tu presupuesto.</p></details>
+      <details class="qa"><summary>¿En qué zonas construyen?</summary><p>Central y alrededores. La visita y la medición son sin costo en Asunción y alrededores. Si estás un poco más lejos, escribinos igual y lo evaluamos.</p></details>
+      <details class="qa"><summary>¿Y si después de la visita no avanzo?</summary><p>No pasa nada. La visita y la medición son sin costo y no te comprometen a nada. Te quedás con la idea y el precio para decidir con tiempo.</p></details>
+      <details class="qa"><summary>¿Las imágenes de los modelos son quinchos construidos?</summary><p>No: son diseños 3D, y por eso los marcamos así. Muestran cómo queda cada modelo. En la visita vemos cómo se adapta a tu patio.</p></details>
+      <details class="qa"><summary>¿Hacen quinchos con piscina?</summary><p>Sí, también construimos piscinas, la podemos agregar en cualquiera de las opciones de quincho con un diseño personalizado.</p></details>
+    </div>
+  </div>
+</section>
 
-<!-- ===================== CONVERSIÓN / FORM ===================== -->
-<section class="sect lead" id="cotizar">
-  <div class="wrap lead__in">
-    <div>
-      <span class="eyebrow">Empecemos</span>
-      <h2>Pedí tu cotización sin compromiso.</h2>
-      <p class="lead__lead">Dejá tus datos y te escribinos por WhatsApp para empezar a hablar de tu quincho. La visita de medición es sin costo en Asunción y alrededores.</p>
-      <ul class="lead__assure">
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> Respuesta el mismo día hábil</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> Visita y medición sin costo (Asunción y alrededores)</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> Presupuesto cerrado</li>
+<!-- ===================== AGENDA (de noche, junto al fuego) ===================== -->
+<section class="sect t-night dark agenda" id="agenda" data-tone="dark" aria-labelledby="agendaTitle">
+  <div class="embers" aria-hidden="true">
+    <i style="left:12%;--d:7s;--t:0s;--x:12px"></i><i style="left:24%;--d:8.5s;--t:2s;--x:-10px"></i>
+    <i style="left:48%;--d:7.5s;--t:3.5s;--x:9px"></i><i style="left:66%;--d:9s;--t:1.2s;--x:-8px"></i>
+    <i style="left:80%;--d:8s;--t:4.4s;--x:10px"></i><i style="left:90%;--d:9.5s;--t:5.8s;--x:-12px"></i>
+  </div>
+  <div class="wrap agenda__in">
+    <div class="agenda__pitch">
+      <h2 class="h2" id="agendaTitle" style="color:#fff" tabindex="-1">Agendá la visita sin costo.</h2>
+      <p class="lead">Son cuatro pasos cortos. Venimos, medimos y te damos el precio cerrado por escrito.</p>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Visita y medición sin costo en Asunción y alrededores</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Precio cerrado por escrito antes de empezar</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Día y hora se confirman por WhatsApp</li>
       </ul>
     </div>
 
-    <div class="form" id="leadForm">
-      <div class="form__fields">
-        <div class="field" data-field="name">
-          <label for="f_name">Nombre</label>
-          <input id="f_name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" />
-          <span class="err">Contanos cómo te llamás.</span>
+    <div class="card">
+      <noscript>
+        <p style="font-size:1.1rem;color:#fff;margin-bottom:14px">Escribinos por WhatsApp y coordinamos la visita.</p>
+        <a class="btn btn--wa btn--block" href="https://wa.me/595972827903?text=Hola%20%F0%9F%91%8B%20quiero%20agendar%20una%20visita%20sin%20costo.">WhatsApp: 0972 827 903</a>
+      </noscript>
+
+      <form id="agendaForm" novalidate hidden aria-labelledby="agendaTitle">
+        <ol class="prog" id="prog" aria-label="Progreso">
+          <li data-p="1">Modelo</li><li data-p="2">Proyecto</li><li data-p="3">Visita</li><li data-p="4">Datos</li>
+        </ol>
+        <p class="sr-only" id="stepLive" aria-live="polite"></p>
+
+        <!-- PASO 1: modelo -->
+        <fieldset class="step" data-step="1" aria-labelledby="s1t">
+          <h3 class="step__title" id="s1t" tabindex="-1">¿Qué modelo te interesa?</h3>
+          <p class="step__hint">Si no sabés todavía, lo vemos juntos en la visita.</p>
+          <div class="q" data-q="modelo">
+            <div class="opts" id="modelOpts">
+              <label class="opt"><input type="radio" name="modelo" value="esencial" /><span class="opt__main">Esencial · 18 m²<small>desde <span data-price-from="esencial">Gs. 48.000.000</span></small></span></label>
+              <label class="opt"><input type="radio" name="modelo" value="pro" /><span class="opt__main">Pro · 30 m²<small>desde <span data-price-from="pro">Gs. 84.000.000</span></small></span></label>
+              <label class="opt"><input type="radio" name="modelo" value="elite" /><span class="opt__main">Elite · 42 m²<small>desde <span data-price-from="elite">Gs. 135.000.000</span></small></span></label>
+              <label class="opt"><input type="radio" name="modelo" value="nose" /><span class="opt__main">No sé todavía<small>Te ayudamos a elegir</small></span></label>
+            </div>
+            <p class="err" id="err_modelo" hidden>Elegí un modelo o "No sé todavía".</p>
+          </div>
+          <div class="chipnote" id="patioNote" hidden><span>Medidas del patio: <b id="patioNoteTxt"></b></span><button class="link2" type="button" id="patioNoteX">Quitar</button></div>
+        </fieldset>
+
+        <!-- PASO 2: tu proyecto -->
+        <fieldset class="step" data-step="2" aria-labelledby="s2t" hidden>
+          <h3 class="step__title" id="s2t" tabindex="-1">Contanos de tu proyecto</h3>
+          <fieldset class="q" data-q="tiene_lugar">
+            <legend>¿Ya tenés el lugar?</legend>
+            <div class="opts opts--2">
+              <label class="opt"><input type="radio" name="tiene_lugar" value="si" /><span>Sí</span></label>
+              <label class="opt"><input type="radio" name="tiene_lugar" value="no" /><span>Todavía no</span></label>
+            </div>
+            <p class="err" id="err_tiene_lugar" hidden>Elegí una opción.</p>
+          </fieldset>
+          <fieldset class="q" data-q="plazo">
+            <legend>¿Para cuándo?</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="plazo" value="0_3" /><span>Próximos 3 meses</span></label>
+              <label class="opt"><input type="radio" name="plazo" value="3_6" /><span>3 a 6 meses</span></label>
+              <label class="opt"><input type="radio" name="plazo" value="mas_6" /><span>Más adelante o estoy averiguando</span></label>
+            </div>
+            <p class="err" id="err_plazo" hidden>Elegí una opción.</p>
+          </fieldset>
+          <!-- Los millones salen de CONFIG; los valores (menos_48, etc.) no cambian: los usa la calificación y el CRM. -->
+          <fieldset class="q" data-q="inversion">
+            <legend>¿Cuánto pensás invertir?</legend>
+            <div class="opts opts--2">
+              <label class="opt"><input type="radio" name="inversion" value="menos_48" /><span>Menos de <span data-price-millions="esencial">48</span> millones</span></label>
+              <label class="opt"><input type="radio" name="inversion" value="48_84" /><span><span data-price-millions="esencial">48</span> a <span data-price-millions="pro">84</span> millones</span></label>
+              <label class="opt"><input type="radio" name="inversion" value="84_135" /><span><span data-price-millions="pro">84</span> a <span data-price-millions="elite">135</span> millones</span></label>
+              <label class="opt"><input type="radio" name="inversion" value="mas_135" /><span>Más de <span data-price-millions="elite">135</span> millones</span></label>
+            </div>
+            <p class="err" id="err_inversion" hidden>Elegí una opción.</p>
+          </fieldset>
+        </fieldset>
+
+        <!-- PASO 3: la visita (o, si no califica, recibir información) -->
+        <fieldset class="step" data-step="3" aria-labelledby="s3t" hidden>
+          <h3 class="step__title" id="s3t" tabindex="-1">¿Cuándo te viene bien la visita?</h3>
+          <p class="step__hint" id="s3hint">Te confirmamos día y hora por WhatsApp.</p>
+          <div class="fld" data-q="ciudad">
+            <label for="f_ciudad">Ciudad o barrio</label>
+            <input id="f_ciudad" name="ciudad" type="text" autocomplete="address-level2" placeholder="Ej: Lambaré, Villa Morra" maxlength="80" />
+            <p class="err" id="err_ciudad" hidden>Contanos en qué ciudad o barrio está el patio.</p>
+          </div>
+          <div id="visitFields">
+            <div class="fld" data-q="dia">
+              <label for="f_dia">Día preferido</label>
+              <select id="f_dia" name="dia"><option value="">Elegí un día</option></select>
+              <p class="err" id="err_dia" hidden>Elegí un día.</p>
+            </div>
+            <fieldset class="q" data-q="franja" style="margin-top:14px">
+              <legend>¿Mañana o tarde?</legend>
+              <div class="opts opts--2">
+                <label class="opt"><input type="radio" name="franja" value="manana" /><span>Mañana</span></label>
+                <label class="opt"><input type="radio" name="franja" value="tarde" /><span>Tarde</span></label>
+              </div>
+              <p class="err" id="err_franja" hidden>Elegí mañana o tarde.</p>
+            </fieldset>
+          </div>
+        </fieldset>
+
+        <!-- PASO 4: tus datos -->
+        <fieldset class="step" data-step="4" aria-labelledby="s4t" hidden>
+          <h3 class="step__title" id="s4t" tabindex="-1">¿A quién le escribimos?</h3>
+          <div class="fld" data-q="name">
+            <label for="f_name">Nombre</label>
+            <input id="f_name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" maxlength="80" />
+            <p class="err" id="err_name" hidden>Contanos cómo te llamás.</p>
+          </div>
+          <div class="fld" data-q="phone">
+            <label for="f_phone">Celular</label>
+            <input id="f_phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" maxlength="20" />
+            <p class="err" id="err_phone" hidden>Escribí un celular paraguayo, por ejemplo 0981 123 456 o +595 981 123 456.</p>
+          </div>
+          <p class="fine">Te escribimos solo por esta consulta. No compartimos tus datos.</p>
+        </fieldset>
+
+        <p class="step__status" id="stepStatus" role="alert"></p>
+        <div class="step__nav">
+          <button class="link2" type="button" id="stepBack" hidden>← Volver</button>
+          <button class="btn btn--main" type="button" id="stepNext">Siguiente</button>
+          <button class="btn btn--main" type="submit" id="stepSubmit" hidden>Pedir mi visita</button>
         </div>
-        <div class="field" data-field="phone">
-          <label for="f_phone">Celular</label>
-          <input id="f_phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" />
-          <span class="err">Necesitamos un celular válido para escribirte.</span>
-        </div>
-        <div class="field" data-field="design">
-          <label for="f_design">Quincho seleccionado</label>
-          <select id="f_design" name="design">
-            <option value="">Todavía no sé / quiero asesoramiento</option>
-          </select>
-        </div>
-        <div class="field" data-field="msg">
-          <label for="f_msg">Consulta</label>
-          <textarea id="f_msg" name="message" rows="3" placeholder="Contanos para cuántas personas, si ya tenés el terreno, etc. (opcional)"></textarea>
-        </div>
-        <button class="btn btn--wa btn--block" id="leadWhatsapp" type="button" style="margin-top:4px">Enviar por WhatsApp</button>
-        <p class="form__note">Al enviar, te contactaremos por WhatsApp. No compartimos tus datos.</p>
-      </div>
-      <div class="form__ok">
-        <h3>¡Listo! 🔥</h3>
-        <p id="leadOkMsg">Recibimos tu consulta. Te contactamos a la brevedad.</p>
+      </form>
+
+      <div class="done" id="agendaDone" tabindex="-1" hidden>
+        <h3 id="doneTitle">¡Listo!</h3>
+        <p id="doneMsg">Abrimos WhatsApp con tu mensaje. Envialo y te respondemos por ahí.</p>
+        <dl id="doneList"></dl>
+        <a class="btn btn--wa btn--block" id="waOpenLink" href="https://wa.me/595972827903" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        <p class="fine">Si WhatsApp no se abrió solo, tocá el botón.</p>
       </div>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ===================== FAQ ===================== -->
-<section class="sect" id="faq">
-  <div class="wrap">
-    <span class="eyebrow">Preguntas frecuentes</span>
-    <h2 style="font-size:clamp(2rem,4vw,3rem);margin-top:.5rem;text-align:center">Lo que todos preguntan antes de empezar.</h2>
-    <div class="faq">
-      <details class="qa"><summary>¿Cuánto cuesta un quincho?</summary><p>Depende del estilo, el tamaño y las terminaciones. El valor se define después de la visita de medición y te lo entregamos por escrito antes de empezar.</p></details>
-      <details class="qa"><summary>¿Cuánto tarda la obra?</summary><p>Varía según el diseño y el clima, pero te damos un plazo cerrado en el presupuesto y lo respetamos. Lo coordinamos para no dejarte la obra abierta más de lo necesario.</p></details>
-      <details class="qa"><summary>¿Trabajan con financiación?</summary><p>Coordinamos la forma de pago en etapas según el avance de obra. Contanos tu caso y vemos cómo acomodarlo.</p></details>
-      <details class="qa"><summary>¿Puedo modificar el diseño?</summary><p>Sí. Cada uno de los tres estilos es un punto de partida. Lo adaptamos a tu terreno, al tamaño y a tu presupuesto.</p></details>
-      <details class="qa"><summary>¿Hacen quinchos con piscina?</summary><p>Sí, también construímos piscinas, la podemos agregar en cualquiera de las opciones de quincho con un diseño personalizado.</p></details>
-      <details class="qa"><summary>¿En qué zonas construyen?</summary><p>Central y alrededores. Si estás un poco más lejos, escribinos igual y lo evaluamos.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="foot">
+<!-- ===================== PIE (noche) ===================== -->
+<footer class="foot dark">
   <div class="wrap">
     <div class="foot__in">
       <div>
-        <a class="brand" href="#top" style="margin-bottom:14px">
-          <span class="brand__mark" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none"><path d="M4 16 L20 6 L36 16 Z" fill="currentColor"/><rect x="9" y="18" width="5" height="16" fill="currentColor"/><rect x="26" y="18" width="5" height="16" fill="currentColor"/><rect x="18" y="14" width="4" height="20" fill="currentColor"/></svg>
-          </span>
-          <span class="brand__txt"><span class="brand__name">miquincho<span>.com.py</span></span></span>
+        <a class="brand" href="#top" aria-label="Miquincho, volver al inicio" style="color:#fff">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16 L20 6 L36 16 Z" fill="currentColor"/><rect x="9" y="18" width="5" height="16" fill="currentColor"/><rect x="26" y="18" width="5" height="16" fill="currentColor"/><rect x="18" y="14" width="4" height="20" fill="currentColor"/></svg>
+          <b>Miquincho</b>
         </a>
-        <p style="font-size:.92rem;max-width:34ch">Mejores espacios para disfrutar. Quinchos diseñados y construidos en Paraguay.</p>
+        <p style="margin-top:.6rem;max-width:36ch">Quinchos llave en mano en Asunción y Central. Diseño y obra de Hause Arquitectura + Construcción.</p>
       </div>
       <div>
-        <h4>Navegar</h4>
+        <h2 class="foot__h">Navegar</h2>
         <ul>
-          <li><a href="#disenos">Diseños</a></li>
-          <li><a href="#proceso">Cómo trabajamos</a></li>
-          <li><a href="#cotizar">Cotizar</a></li>
-          <li><a href="#faq">Preguntas</a></li>
+          <li><a href="#modelos">Modelos y precios</a></li>
+          <li><a href="#patio">¿Entra en tu patio?</a></li>
+          <li><a href="#como-sigue">Cómo sigue</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contacto</h4>
+        <h2 class="foot__h">Contacto</h2>
         <ul>
-          <li><a id="footWa" href="#">WhatsApp</a></li>
-          <li><a id="footMail" href="#">Email</a></li>
-          <li id="footAddr">Asunción · Paraguay</li>
+          <!-- WhatsApp directo (real en el HTML). El JS agrega el origen de campaña al mensaje. -->
+          <li><a id="footWa" href="https://wa.me/595972827903?text=Hola%20%F0%9F%91%8B%20quiero%20informaci%C3%B3n%20sobre%20los%20quinchos." target="_blank" rel="noopener">WhatsApp: 0972 827 903</a></li>
+          <li><a id="footMail" href="mailto:info@miquincho.com.py">info@miquincho.com.py</a></li>
+          <li><a id="footIg" href="https://www.instagram.com/miquincho_py/" target="_blank" rel="noopener">Instagram: @miquincho_py</a></li>
+          <li id="footFbItem" hidden><a id="footFb" href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><span>Asunción · Paraguay</span></li>
         </ul>
       </div>
     </div>
     <div class="foot__by">
-      <span>© <span id="yr"></span> miquincho.com.py — Todos los derechos reservados.</span>
-      <span>Diseñado y construido por <a href="https://www.hause.com.py" target="_blank" rel="noopener">Hause · arquitectura + construcción</a></span>
+      <span>© <span id="yr">2026</span> Miquincho (miquincho.com.py)</span>
+      <span>Diseño y obra: <a href="https://www.hause.com.py" target="_blank" rel="noopener">Hause Arquitectura + Construcción</a></span>
     </div>
   </div>
 </footer>
 
-<!-- WhatsApp flotante -->
-<a class="wafab" id="waFab" href="#" target="_blank" rel="noopener" data-cta="fab">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.523 5.26l-.999 3.648 3.965-1.042z"/></svg>
-  <span>Escribinos</span>
-</a>
-
-<!-- Modal cotizar (CTA de las cards) -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal__card">
-    <div class="modal__head">
-      <h3 id="modalTitle">Pedí tu cotización</h3>
-      <button class="modal__x" id="modalX" aria-label="Cerrar">×</button>
-    </div>
-    <div class="modal__body" id="modalBody"><!-- el form se mueve acá al abrir --></div>
-  </div>
-</div>
-
-<!-- Lightbox / visor de fotos de la galería -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotos">
-  <button class="lightbox__x" id="lbClose" aria-label="Cerrar">×</button>
-  <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="Foto anterior">‹</button>
-  <img class="lightbox__img" id="lbImg" src="" alt="" />
-  <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="Foto siguiente">›</button>
-  <div class="lightbox__caption" id="lbCaption"></div>
+<!-- Barra inferior fija (celular): aparece después del hero y se oculta en la agenda. Reemplaza al botón flotante. -->
+<div class="mbar" id="mbar" aria-hidden="true">
+  <p class="mbar__price">Desde <b data-price-min>Gs. 48.000.000</b></p>
+  <a class="btn btn--main" href="#agenda" tabindex="-1" data-cta="barra">Agendar visita sin costo</a>
 </div>
 
 <script>
+document.documentElement.classList.add("js");
 /* =====================================================================
-   quincho.com.py — configuración + lógica
+   Miquincho · configuración + lógica
    Editá SOLO el objeto CONFIG para tu operación diaria.
+   Lo que está vacío queda oculto en la página hasta que lo completes.
    ===================================================================== */
 const CONFIG = {
   brand: {
-    name: "miquincho.com.py",
-    whatsapp: "595972827903",          // ← tu número en formato internacional, sin +
+    name: "Miquincho",
+    whatsapp: "595972827903",          // ← número internacional, sin +
     whatsappText: "Hola 👋 quiero información sobre los quinchos.",
-    email: "info@miquincho.com.py",       // ← cambiá por tu correo
-    address: "Asunción · Paraguay"
+    email: "info@miquincho.com.py",
+    instagram: "https://www.instagram.com/miquincho_py/",
+    facebook: ""                       // ← URL de la página de Facebook (vacío = oculto)
   },
 
-  // Imagen del hero (dejá "" para ver el placeholder). Ej: "renders/hero.jpg"
-  heroImage: "imagenes/hero_3.webp",
-
-  // Medición de anuncios: pegá tus IDs y se disparan los eventos solos.
   analytics: {
-    ga4Id: "",        // ej: "G-XXXXXXXXXX"  (Google Analytics 4)
-    metaPixelId: "1479118830642912"   // ej: "123456789012345" (Meta/Facebook Pixel)
+    ga4Id: "",                          // ← "G-XXXXXXXXXX" (vacío = GA4 no se carga)
+    metaPixelId: "1479118830642912"
   },
 
   // CRM: endpoint que recibe el lead por POST (JSON). Ver crm-google-apps-script.gs.
-  // Si lo dejás "", el formulario igual funciona y manda al WhatsApp.
   crm: { endpoint: "https://script.google.com/macros/s/AKfycbx09aZK3ufUtoO57V1DVkabn9QCF6UVR0kqTh7zPK7Ckb48oQpB9nm1xO0lyRw7W90h/exec" },
 
-  // Promo / barra superior de texto
-  promo: {
-    active: false,
-    text: "🔥 Cupos de obra limitados este mes — agendá tu visita sin costo"
+  // Imagen del hero (ya está en el HTML). Video corto opcional, sin sonido:
+  // no se carga con ahorro de datos, conexión 2G/3G ni "reducir movimiento".
+  hero: {
+    video: { src: "", poster: "imagenes/web/hero-pro-1280.webp" }   // ej: src: "videos/hero.mp4"
   },
 
-  // GALERÍA DE OBRAS (botón "Fotos" en la sección Obras).
-  // Agregá acá TODAS las fotos del brochure. cat: "quincho" o "piscina" (para el filtro).
-  // Subí los archivos a la carpeta imagenes/ y poné el nombre exacto en "src".
-  gallery: [
-    // --- Quinchos / galerías ---
-    { src: "imagenes/quincho_02.jpg", alt: "Galería con jardín vertical y pérgola", cat: "quincho" },
-    // --- Piscinas ---
-    { src: "imagenes/piscina_01.jpg", alt: "Piscina con deck de madera", cat: "piscina" },
-    { src: "imagenes/piscina_02.jpg", alt: "Piscina en mosaico azul con deck", cat: "piscina" },
-    { src: "imagenes/piscina_03.jpg", alt: "Piscina elevada con escalones", cat: "piscina" },
-    { src: "imagenes/piscina_04.jpg", alt: "Detalle de piscina en mosaico azul", cat: "piscina" },
-    { src: "imagenes/piscina_05.jpg", alt: "Piscina en mosaico azul", cat: "piscina" },
-    { src: "imagenes/piscina_06.jpg", alt: "Piscina con pared de piedra natural", cat: "piscina" },
-    { src: "imagenes/piscina_07.jpg", alt: "Piscina con spa y solárium", cat: "piscina" },
-    { src: "imagenes/piscina_08.jpg", alt: "Piscina iluminada de noche", cat: "piscina" },
-    { src: "imagenes/piscina_09.jpg", alt: "Piscina cubierta con pared de agua", cat: "piscina" },
-    { src: "imagenes/piscina_10.jpg", alt: "Piscina en mosaico turquesa", cat: "piscina" },
-    { src: "imagenes/piscina_11.jpg", alt: "Piscina con deck de madera y jardín", cat: "piscina" },
-    { src: "imagenes/piscina_12.jpg", alt: "Piscina con deck y borde de césped", cat: "piscina" },
-    { src: "imagenes/piscina_13.jpg", alt: "Piscina en construcción, revestimiento turquesa", cat: "piscina" },
-  ],
+  share: {
+    url: "https://www.miquincho.com.py/?utm_source=compartir&utm_medium=referido",
+    title: "Miquincho: quinchos llave en mano",
+    text: "Mirá estos quinchos llave en mano en Asunción y Central:"
+  },
 
-  // Los 3 diseños.
-  // FOTOS DE CADA QUINCHO (carrusel en la card):
-  //   - images: array de rutas a fotos. Vacío ([]) muestra el placeholder genérico.
-  //   - Recomendado 5 a 6 fotos por quincho, en este orden: vista general, parrilla,
-  //     mesada/barra, techo/cubierta, deck/piso, iluminación de noche.
-  //   - Subí los archivos a la carpeta imagenes/ con nombres tipo:
-  //       imagenes/esencial-01.jpg ... imagenes/esencial-06.jpg
-  //       imagenes/pro-01.jpg ... imagenes/pro-06.jpg
-  //       imagenes/elite-01.jpg ... imagenes/elite-06.jpg
-  //   - Y completá el array, ej:
-  //       images: ["imagenes/esencial-01.jpg", "imagenes/esencial-02.jpg", "imagenes/esencial-03.jpg"]
+  // "Qué no incluye": ítems confirmados. Vacío = bloque oculto.
+  notIncluded: [],
+
+  // Obras reales terminadas (NUNCA diseños 3D). La sección aparece con 3 o más.
+  // { src: "imagenes/obras/lambare-2024.webp", w: 1200, h: 900, alt: "…", barrio: "Lambaré", m2: 30, year: 2024 }
+  works: [],
+
+  // La arquitecta. La tarjeta aparece cuando están nombre, foto y frase.
+  architect: { name: "", role: "Arquitecta, directora de Hause", photo: "", quote: "" },
+
+  // Los 3 modelos. PRECIOS: única fuente de verdad (guaraníes, número).
+  // dims: medidas reales en metros {w, d}. Vacío = rectángulo 3:2 con la superficie correcta ("proporción orientativa").
+  // El id es el que viaja al CRM y a los eventos: no lo cambies.
   designs: [
-    {
-      id: "esencial",
-      name: "Esencial (18 mt²)",
-      subtitle: "Infaltable en tu hogar",
-      blurb: "Cubierta con estructura metálica, piso de porcelanato, parrilla de mampostería revestida, mesada de granito.",
-      features: ["Cubierta metálica con aislación", "Piso de porcelanato", "Parrilla de mampostería revestida", "Mesada de granito"],
-      images: ["imagenes/quincho_1.jpg", "imagenes/quincho_1_3.png", "imagenes/quincho_1_4.png", "imagenes/quincho_1_5.jpg"]
-    },
-    {
-      id: "pro",
-      name: "Pro (30 mt²)",
-      subtitle: "Diseñado para vos",
-      blurb: "Cubierta con estructura metálica, cielo raso de PVC blanco, piso de porcelanato símil madera, parrilla de mampostería revestida, barra y mesada de mármol o granito.",
-      features: ["Cubierta metálica con aislación", "Cielo raso de PVC blanco", "Piso de porcelanato símil madera", "Parrilla de mampostería revestida","barra y mesada de mármol o granito"],
-      images: ["imagenes/quincho_2.jpeg", "imagenes/quincho_2_1.png","imagenes/quincho_2_2.png"]   // ej: ["imagenes/pro-01.jpg", "imagenes/pro-02.jpg", ...]
-    },
-    {
-      id: "elite",
-      name: "Elite (42 mt²)",
-      subtitle: "La experiencia completa",
-      blurb: "Cubierta con estructura metálica, cielo raso de PVC símil madera, piso de porcelanato, parrilla de mampostería revestida en acero inoxidable, barra y mesada de mármol.",
-      features: ["Cubierta metálica con aislación", "Cielo raso de PVC símil madera","Piso de porcelanato", "Parrilla de mampostería revestida en acero inoxidable", "Barra y mesada de mármol"],
-      images: ["imagenes/quincho_3.jpeg", "imagenes/quincho_3_1.png","imagenes/quincho_3_2.png"]   // ej: ["imagenes/elite-01.jpg", "imagenes/elite-02.jpg", ...]
-    }
+    { id: "esencial", name: "Esencial", areaM2: 18, priceFromGs: 48000000,  dims: { w: null, d: null } },
+    { id: "pro",      name: "Pro",      areaM2: 30, priceFromGs: 84000000,  dims: { w: null, d: null } },
+    { id: "elite",    name: "Elite",    areaM2: 42, priceFromGs: 135000000, dims: { w: null, d: null } }
   ]
 };
 
@@ -747,6 +1059,23 @@ const safeLS = {
   get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
   set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const fmtNum = (n, dec=1) => Number(n).toLocaleString("es-PY", { maximumFractionDigits: dec, minimumFractionDigits: 0 });
+
+/* ---------- precios ---------- */
+function formatGs(n){ return "Gs. " + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+function designById(id){ return CONFIG.designs.find(d => d.id === id) || null; }
+function designLabel(d){ return `${d.name} (${d.areaM2} m²)`; }
+function minPriceGs(){ return Math.min(...CONFIG.designs.map(d => d.priceFromGs)); }
+function applyPrices(){
+  const setText = (el, txt) => {
+    if(el.textContent.trim() !== txt){ console.warn("Precio del HTML distinto de CONFIG:", el.textContent.trim(), "→", txt); el.textContent = txt; }
+  };
+  $$("[data-price-from]").forEach(el => { const d = designById(el.dataset.priceFrom); if(d) setText(el, formatGs(d.priceFromGs)); });
+  $$("[data-price-millions]").forEach(el => { const d = designById(el.dataset.priceMillions); if(d) setText(el, String(d.priceFromGs / 1e6)); });
+  $$("[data-price-min]").forEach(el => setText(el, formatGs(minPriceGs())));
+}
 
 /* ---------- ATRIBUCIÓN: de qué anuncio vino ---------- */
 function captureAttribution(){
@@ -754,18 +1083,15 @@ function captureAttribution(){
   const keys = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","ttclid"];
   const touch = { ts: new Date().toISOString(), landing: location.pathname, referrer: document.referrer || "directo" };
   keys.forEach(k => { const v = p.get(k); if(v) touch[k] = v; });
-
-  // first-touch persiste (si el navegador lo permite); last-touch es esta visita
   let first = safeLS.get("q_first_touch");
   if(!first){ first = touch; safeLS.set("q_first_touch", first); }
   safeLS.set("q_last_touch", touch);
   return { first, last: touch };
 }
 const ATTR = captureAttribution();
-// Origen legible para el equipo de ventas (lo más útil): campaña > source > referrer
 const ATTR_LABEL = ATTR.last.utm_campaign || ATTR.last.utm_source || ATTR.first.utm_campaign || ATTR.first.utm_source || (ATTR.last.referrer === "directo" ? "Directo" : "Referido");
 
-/* ---------- ANALYTICS: dispara a GA4 + Meta Pixel si están cargados ---------- */
+/* ---------- ANALYTICS ---------- */
 function loadAnalytics(){
   const { ga4Id, metaPixelId } = CONFIG.analytics;
   if(ga4Id){
@@ -784,187 +1110,432 @@ function loadAnalytics(){
     fbq('init', metaPixelId); fbq('track', 'PageView');
   }
 }
-// Mapa de eventos del embudo → eventos estándar de cada plataforma
-const FB_MAP = { view_design:"ViewContent", open_quote:"InitiateCheckout", lead_submit:"Lead", whatsapp_click:"Contact" };
+// Evento GA4 → evento Meta. Los que no están acá van solo a GA4 (agenda_paso, share, open_quote…).
+// Lead SOLO sale de generate_lead (envío válido y calificado).
+const FB_EVENTS = {
+  view_design:      ["track", "ViewContent"],
+  generate_lead:    ["track", "Lead"],
+  consulta_general: ["trackCustom", "ConsultaGeneral"],
+  contact_whatsapp: ["track", "Contact"],
+  simulador_patio:  ["trackCustom", "SimuladorPatio"]
+};
+// Nunca datos personales: ni nombre, ni celular, ni barrio, ni textos libres.
 function track(event, params={}){
   const payload = { ...params, source: ATTR_LABEL, utm_campaign: ATTR.last.utm_campaign || "" };
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event, ...payload });
   if(window.gtag) gtag("event", event, payload);
-  if(window.fbq && FB_MAP[event]) fbq("track", FB_MAP[event], params);
+  const fb = FB_EVENTS[event];
+  if(window.fbq && fb) fbq(fb[0], fb[1], params);
 }
 
 /* ---------- WhatsApp con atribución incluida ---------- */
-function waLink(extra=""){
-  const lines = [CONFIG.brand.whatsappText];
-  if(extra) lines.push(extra);
-  lines.push("\n(Origen: " + ATTR_LABEL + ")");
+function waLink(extra="", greeting=CONFIG.brand.whatsappText){
+  const lines = [greeting];
+  if(extra) lines.push("", extra);
+  lines.push("", "(Origen: " + ATTR_LABEL + ")");
   return "https://wa.me/" + CONFIG.brand.whatsapp + "?text=" + encodeURIComponent(lines.join("\n"));
 }
 
-/* ---------- RENDER de las cards de diseño ---------- */
-function renderCardMedia(d){
-  const imgs = (d.images || []).filter(Boolean);
-  if(!imgs.length){
-    return `<div class="slot"><div>
-               <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 L12 4 L21 13"/><path d="M5 13v7h14v-7"/></svg>
-               <small>Fotos de "${d.name}" acá</small></div></div>`;
+/* ---------- contenido que sale de CONFIG ---------- */
+function renderConfigContent(){
+  if(CONFIG.notIncluded.length){
+    $("#notIncludedList").innerHTML = CONFIG.notIncluded.map(t => `<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B5046" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>${esc(t)}</li>`).join("");
+    $("#notIncluded").hidden = false;
   }
-  if(imgs.length === 1){
-    return `<img src="${imgs[0]}" alt="Quincho ${d.name}" loading="lazy" style="width:100%;height:100%;object-fit:cover">`;
+  const works = (CONFIG.works || []).filter(w => w && w.src);
+  if(works.length >= 3){
+    $("#worksGrid").innerHTML = works.map(w => `
+      <figure class="work">
+        <img src="${esc(w.src)}" alt="${esc(w.alt || "")}" ${w.w ? `width="${+w.w}" height="${+w.h}"` : ""} loading="lazy" decoding="async">
+        <figcaption>${esc(w.barrio || "")}<span>${w.m2 ? esc(w.m2) + " m²" : ""}${w.m2 && w.year ? " · " : ""}${w.year ? esc(w.year) : ""}</span></figcaption>
+      </figure>`).join("");
+    $("#obras").hidden = false;
   }
-  const slides = imgs.map((src,i)=>`<div class="carousel__slide${i===0?" is-active":""}"><img src="${src}" alt="Quincho ${d.name} — foto ${i+1}" loading="lazy"></div>`).join("");
-  const dots = imgs.map((_,i)=>`<button type="button" class="carousel__dot${i===0?" is-active":""}" data-dot="${i}" aria-label="Ir a foto ${i+1} de ${d.name}" aria-current="${i===0?"true":"false"}"></button>`).join("");
-  return `
-    <div class="carousel" id="car-${d.id}" data-count="${imgs.length}" tabindex="0" role="region" aria-label="Fotos de ${d.name}">
-      <div class="carousel__track">${slides}</div>
-      <button type="button" class="carousel__arrow carousel__arrow--prev" data-dir="-1" aria-label="Foto anterior">‹</button>
-      <button type="button" class="carousel__arrow carousel__arrow--next" data-dir="1" aria-label="Foto siguiente">›</button>
-      <div class="carousel__dots">${dots}</div>
-    </div>`;
-}
-
-function initCarousels(){
-  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  $$(".carousel").forEach(car => {
-    const count = parseInt(car.dataset.count, 10);
-    const slides = $$(".carousel__slide", car);
-    const dots = $$(".carousel__dot", car);
-    let idx = 0, timer = null;
-
-    function show(i){
-      idx = (i + count) % count;
-      slides.forEach((s,j) => s.classList.toggle("is-active", j === idx));
-      dots.forEach((dd,j) => { dd.classList.toggle("is-active", j === idx); dd.setAttribute("aria-current", j === idx ? "true" : "false"); });
-    }
-    function next(){ show(idx + 1); }
-    function prev(){ show(idx - 1); }
-    function stop(){ if(timer){ clearInterval(timer); timer = null; } }
-    function start(){ stop(); if(!reduceMotion) timer = setInterval(next, 4000); }
-
-    car.addEventListener("mouseenter", stop);
-    car.addEventListener("mouseleave", start);
-    car.addEventListener("focusin", stop);
-    car.addEventListener("focusout", start);
-    car.querySelector(".carousel__arrow--prev").addEventListener("click", e => { e.stopPropagation(); prev(); start(); });
-    car.querySelector(".carousel__arrow--next").addEventListener("click", e => { e.stopPropagation(); next(); start(); });
-    dots.forEach(dot => dot.addEventListener("click", e => { e.stopPropagation(); show(parseInt(dot.dataset.dot, 10)); start(); }));
-    car.addEventListener("keydown", e => {
-      if(e.key === "ArrowRight"){ next(); start(); }
-      if(e.key === "ArrowLeft"){ prev(); start(); }
-    });
-
-    start();
-  });
-}
-
-function renderDesigns(){
-  const wrap = $("#designs"); wrap.innerHTML = "";
-  const sel = $("#f_design");
-  // mantener opción 0
-  sel.length = 1;
-
-  CONFIG.designs.forEach(d => {
-    const card = document.createElement("article");
-    card.className = "card"; card.id = "card-" + d.id;
-    card.innerHTML = `
-      <div class="card__media">
-        <span class="card__tag">${d.subtitle}</span>
-        ${renderCardMedia(d)}
-      </div>
-      <div class="card__body">
-        <h3 class="card__name">${d.name}</h3>
-        <p class="card__sub">${d.subtitle}</p>
-        <p class="card__blurb">${d.blurb}</p>
-        <ul class="card__feats">${d.features.map(f=>`<li>${f}</li>`).join("")}</ul>
-        <button class="btn btn--ember btn--block card__cta" data-pick="${d.id}">Pedir cotización</button>
-      </div>`;
-    wrap.appendChild(card);
-
-    // opción en el select del form
-    const o = document.createElement("option");
-    o.value = d.id; o.textContent = `${d.name} — ${d.subtitle}`;
-    sel.appendChild(o);
-  });
-
-  // CTA de cada card → abre modal con diseño preseleccionado
-  $$('[data-pick]').forEach(b => b.addEventListener("click", () => openQuote(b.dataset.pick)));
-  initCarousels();
-}
-
-/* ---------- PROMO BAR ---------- */
-function renderPromo(){
-  const bar = $("#promobar");
-  if(CONFIG.promo.active && CONFIG.promo.text){ bar.hidden = false; bar.innerHTML = CONFIG.promo.text; }
-  else bar.hidden = true;
-}
-
-/* ---------- enlaces de marca (WA, mail, dirección) ---------- */
-function wireBrand(){
-  $("#waFab").href = waLink();
-  $("#footWa").href = waLink();
-  $("#footMail").href = "mailto:" + CONFIG.brand.email;
-  $("#footMail").textContent = CONFIG.brand.email;
-  $("#footAddr").textContent = CONFIG.brand.address;
+  const a = CONFIG.architect || {};
+  if(a.name && a.photo && a.quote){
+    $("#archPhoto").src = a.photo; $("#archPhoto").alt = "Foto de " + a.name;
+    $("#archQuote").textContent = a.quote; $("#archName").textContent = a.name; $("#archRole").textContent = a.role || "";
+    $("#arch").hidden = false;
+  }
+  const footWa = $("#footWa");
+  footWa.href = waLink();
+  footWa.addEventListener("click", () => track("contact_whatsapp", { placement: "footer" }));
+  if(CONFIG.brand.facebook){ $("#footFb").href = CONFIG.brand.facebook; $("#footFbItem").hidden = false; }
   $("#yr").textContent = new Date().getFullYear();
-  if(CONFIG.heroImage){
-    $("#heroSlot").outerHTML = `<img src="${CONFIG.heroImage}" alt="Quincho destacado" style="width:100%;height:100%;object-fit:cover">`;
+}
+
+/* ---------- video del hero (opcional) ---------- */
+function initHeroVideo(){
+  const v = CONFIG.hero.video, c = navigator.connection;
+  const slow = c && (c.saveData || /(^|-)2g|3g/.test(c.effectiveType || ""));
+  if(!v.src || REDUCED || slow) return;
+  const vid = document.createElement("video");
+  Object.assign(vid, { muted: true, loop: true, playsInline: true, autoplay: true, preload: "metadata", poster: v.poster });
+  vid.setAttribute("aria-hidden", "true"); vid.setAttribute("muted", ""); vid.setAttribute("playsinline", "");
+  vid.src = v.src;
+  vid.addEventListener("canplay", () => $("#heroImg").replaceWith(vid), { once: true });
+  vid.load();
+}
+
+/* =====================================================================
+   SIMULADOR "¿ENTRA EN TU PATIO?"
+   ===================================================================== */
+const SIM_EXAMPLE = { W: 8, D: 12 };
+const sim = { W: null, D: null, model: "pro", rot: false, x: 0, y: 0, touched: false, tracked: false };
+
+// "8,5" → 8.5 · vacío → null · inválido → NaN
+function parseMeters(raw){
+  const s = String(raw || "").trim().replace(/\s/g, "").replace(",", ".");
+  if(!s) return null;
+  if(!/^\d+(\.\d+)?$/.test(s)) return NaN;
+  return parseFloat(s);
+}
+function validMeters(v){ return typeof v === "number" && v >= 2 && v <= 200; }
+
+// Medidas del quincho: de CONFIG o, si faltan, rectángulo 3:2 con la superficie del modelo.
+function modelDims(d){
+  if(d.dims && d.dims.w > 0 && d.dims.d > 0) return { w: d.dims.w, d: d.dims.d, approx: false };
+  const w = Math.sqrt(d.areaM2 * 3 / 2);
+  return { w, d: d.areaM2 / w, approx: true };
+}
+// ¿Entra? Pura: devuelve "si" (así como está), "girado" (solo girándolo) o "no".
+function fitState(W, D, qw, qd){
+  if(qw <= W + 1e-9 && qd <= D + 1e-9) return "si";
+  if(qd <= W + 1e-9 && qw <= D + 1e-9) return "girado";
+  return "no";
+}
+function simPatio(){
+  const usingExample = !(validMeters(sim.W) && validMeters(sim.D));
+  return usingExample ? { W: SIM_EXAMPLE.W, D: SIM_EXAMPLE.D, example: true } : { W: sim.W, D: sim.D, example: false };
+}
+function simQuincho(){
+  const d = designById(sim.model), m = modelDims(d);
+  return sim.rot ? { w: m.d, d: m.w, approx: m.approx, design: d } : { w: m.w, d: m.d, approx: m.approx, design: d };
+}
+function clampPos(){
+  const P = simPatio(), Q = simQuincho();
+  const lo = (A, a) => Math.min(0, A - a), hi = (A, a) => Math.max(0, A - a);
+  sim.x = Math.min(hi(P.W, Q.w), Math.max(lo(P.W, Q.w), sim.x));
+  sim.y = Math.min(hi(P.D, Q.d), Math.max(lo(P.D, Q.d), sim.y));
+}
+function centerQ(){ const P = simPatio(), Q = simQuincho(); sim.x = (P.W - Q.w) / 2; sim.y = (P.D - Q.d) / 2; }
+
+const SVGNS = "http://www.w3.org/2000/svg";
+function svgEl(tag, attrs, parent){
+  const el = document.createElementNS(SVGNS, tag);
+  for(const k in attrs) el.setAttribute(k, attrs[k]);
+  if(parent) parent.appendChild(el);
+  return el;
+}
+
+function drawSim(){
+  const P = simPatio(), Q = simQuincho(), svg = $("#simSvg");
+  clampPos();
+  const big = Math.max(P.W, P.D);
+  const pad = Math.max(1.2, big * 0.12), fs = Math.max(0.32, big / 24);
+  svg.setAttribute("viewBox", `${-pad} ${-pad} ${P.W + pad * 2} ${P.D + pad * 2.2}`);
+  svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+  [...svg.querySelectorAll(":scope > g, :scope > defs")].forEach(n => n.remove());
+
+  const defs = svgEl("defs", {}, svg);
+  const pat = svgEl("pattern", { id: "grid1m", width: 1, height: 1, patternUnits: "userSpaceOnUse" }, defs);
+  svgEl("path", { d: "M1 0H0V1", fill: "none", stroke: "rgba(33,27,22,.10)", "stroke-width": 1, "vector-effect": "non-scaling-stroke" }, pat);
+  const hatch = svgEl("pattern", { id: "hatchQ", width: .5, height: .5, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs);
+  svgEl("rect", { width: .5, height: .5, fill: "rgba(226,73,31,.16)" }, hatch);
+  svgEl("line", { x1: 0, y1: 0, x2: 0, y2: .5, stroke: "rgba(226,73,31,.35)", "stroke-width": 1.5, "vector-effect": "non-scaling-stroke" }, hatch);
+
+  const g = svgEl("g", {}, svg);
+  // patio
+  svgEl("rect", { x: 0, y: 0, width: P.W, height: P.D, fill: "#E3E8D2" }, g);
+  svgEl("rect", { x: 0, y: 0, width: P.W, height: P.D, fill: "url(#grid1m)" }, g);
+  svgEl("rect", { x: 0, y: 0, width: P.W, height: P.D, fill: "none", stroke: "#211B16", "stroke-width": 2, "stroke-dasharray": "6 4", "vector-effect": "non-scaling-stroke" }, g);
+  // cotas
+  const tW = svgEl("text", { x: P.W / 2, y: -pad * 0.35, "text-anchor": "middle", "font-size": fs, "font-weight": 600, fill: "#211B16", "font-family": "Inter, sans-serif" }, g);
+  tW.textContent = fmtNum(P.W, 2) + " m";
+  const tD = svgEl("text", { x: -pad * 0.35, y: P.D / 2, "text-anchor": "middle", "font-size": fs, "font-weight": 600, fill: "#211B16", "font-family": "Inter, sans-serif", transform: `rotate(-90 ${-pad * 0.35} ${P.D / 2})` }, g);
+  tD.textContent = fmtNum(P.D, 2) + " m";
+  // escala 1 m
+  const sy = P.D + pad * 0.7;
+  svgEl("path", { d: `M0 ${sy - .15}V${sy}H1V${sy - .15}`, fill: "none", stroke: "#211B16", "stroke-width": 2, "vector-effect": "non-scaling-stroke" }, g);
+  const tS = svgEl("text", { x: 1 + fs * .4, y: sy, "font-size": fs * .85, fill: "#5B5046", "font-family": "Inter, sans-serif", "dominant-baseline": "middle" }, g);
+  tS.textContent = "1 m";
+
+  // persona a escala, vista desde arriba (hombros ~0,5 m)
+  const px = Math.min(P.W - .45, P.W * .88), py = Math.min(P.D - .45, P.D * .9);
+  const person = svgEl("g", { transform: `translate(${px} ${py})`, "aria-hidden": "true" }, g);
+  svgEl("ellipse", { cx: 0, cy: 0, rx: .25, ry: .14, fill: "#211B16" }, person);
+  svgEl("circle", { cx: 0, cy: 0, r: .11, fill: "#5B5046" }, person);
+  const tP = svgEl("text", { x: 0, y: -.32, "text-anchor": "middle", "font-size": fs * .7, fill: "#211B16", "font-family": "Inter, sans-serif" }, person);
+  tP.textContent = "Persona";
+
+  // quincho
+  const st = fitState(P.W, P.D, Q.w, Q.d);
+  const fits = st === "si";
+  const q = svgEl("g", { class: "simq", id: "simQ", tabindex: 0, transform: `translate(${sim.x} ${sim.y})`, role: "button",
+    "aria-label": `${Q.design.name} · ${Q.design.areaM2} m². Quincho de ${fmtNum(Q.w)} por ${fmtNum(Q.d)} m. Flechas para mover, G para girar.` }, g);
+  svgEl("rect", { class: "simq__box", x: 0, y: 0, width: Q.w, height: Q.d, fill: fits ? "url(#hatchQ)" : "rgba(163,38,11,.18)",
+    stroke: fits ? "#CC4219" : "#A3260B", "stroke-width": 3, "stroke-dasharray": fits ? "none" : "7 4", "vector-effect": "non-scaling-stroke" }, q);
+  // parrilla: marca en el lado corto (muestra la orientación)
+  const gw = Math.min(Q.w, Q.d) * .34, gd = .6;
+  if(Q.w >= Q.d) svgEl("rect", { x: .15, y: (Q.d - gw) / 2, width: gd, height: gw, fill: "#211B16", rx: .05 }, q);
+  else svgEl("rect", { x: (Q.w - gw) / 2, y: .15, width: gw, height: gd, fill: "#211B16", rx: .05 }, q);
+  const tQ = svgEl("text", { x: Q.w / 2, y: Q.d / 2, "text-anchor": "middle", "dominant-baseline": "middle", "font-size": fs * .95, "font-weight": 700, fill: "#211B16", "font-family": "Inter, sans-serif", "pointer-events": "none" }, q);
+  tQ.textContent = `${Q.design.name} · ${Q.design.areaM2} m²`;
+
+  wireDrag(q);
+  $("#simSvgDesc").textContent = `Patio de ${fmtNum(P.W, 2)} por ${fmtNum(P.D, 2)} metros con un quincho ${Q.design.name} de ${fmtNum(Q.w)} por ${fmtNum(Q.d)} metros. ${fits ? "Entra." : "No entra así."}`;
+  updateSimText(P, Q, st);
+}
+
+function updateSimText(P, Q, st){
+  const areaP = P.W * P.D, areaQ = Q.w * Q.d;
+  $("#statPatio").textContent = fmtNum(areaP) + " m²";
+  $("#statQ").textContent = fmtNum(areaQ) + " m²";
+  $("#statFree").textContent = st === "si" ? fmtNum(areaP - areaQ) + " m²" : "—";
+  $("#simBadge").hidden = !P.example;
+  $("#simProp").hidden = !Q.approx;
+  const msg = $("#simMsg");
+  msg.classList.toggle("is-ok", st === "si");
+  const prefix = P.example ? "Con el patio de ejemplo: " : "";
+  if(st === "si"){
+    msg.innerHTML = `${prefix}El ${esc(Q.design.name)} entra. Ocupa ${fmtNum(areaQ)} m² y te quedan ${fmtNum(areaP - areaQ)} m² libres.`;
+  } else if(st === "girado"){
+    msg.innerHTML = `${prefix}Así no entra, pero girado sí. <button class="link2" type="button" data-sim-act="rotate">Girarlo</button>`;
+  } else {
+    // el modelo más grande que entra (en alguna orientación)
+    const alt = [...CONFIG.designs].sort((a, b) => b.areaM2 - a.areaM2)
+      .find(d => d.id !== Q.design.id && d.areaM2 < Q.design.areaM2 && (() => { const m = modelDims(d); return fitState(P.W, P.D, m.w, m.d) !== "no"; })());
+    msg.innerHTML = alt
+      ? `${prefix}El ${esc(Q.design.name)} no entra tal cual. El ${esc(alt.name)} (${alt.areaM2} m²) sí. <button class="link2" type="button" data-sim-act="model" data-id="${alt.id}">Probar con ${esc(alt.name)}</button>`
+      : `${prefix}Ningún modelo entra tal cual en este patio. Lo adaptamos a tu espacio en la visita.`;
   }
-  // eventos de click WhatsApp
-  $$('[data-cta]').forEach(el => {
-    if(el.classList.contains("wafab")) el.addEventListener("click", ()=> track("whatsapp_click", { placement:"fab" }));
+}
+
+function markSimUsed(){
+  sim.touched = true;
+  if(sim.tracked) return;
+  sim.tracked = true;   // un solo evento por uso del simulador (por visita)
+  const P = simPatio(), Q = simQuincho();
+  track("simulador_patio", { design: sim.model, entra: fitState(P.W, P.D, Q.w, Q.d) });
+}
+
+let liveTimer = null;
+function announceMove(){
+  clearTimeout(liveTimer);
+  liveTimer = setTimeout(() => {
+    $("#simLive").textContent = `Quincho a ${fmtNum(Math.max(0, sim.x))} metros del borde izquierdo y ${fmtNum(Math.max(0, sim.y))} del borde de arriba.`;
+  }, 400);
+}
+
+function wireDrag(q){
+  const svg = $("#simSvg");
+  let start = null;
+  const toSvg = e => { const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); };
+  q.addEventListener("pointerdown", e => {
+    e.preventDefault(); q.setPointerCapture(e.pointerId);
+    const p = toSvg(e); start = { px: p.x, py: p.y, x: sim.x, y: sim.y };
   });
-  $("#footWa").addEventListener("click", ()=> track("whatsapp_click", { placement:"footer" }));
+  q.addEventListener("pointermove", e => {
+    if(!start) return;
+    const p = toSvg(e);
+    sim.x = start.x + (p.x - start.px); sim.y = start.y + (p.y - start.py);
+    clampPos(); q.setAttribute("transform", `translate(${sim.x} ${sim.y})`);
+  });
+  const end = () => { if(start){ start = null; markSimUsed(); announceMove(); } };
+  q.addEventListener("pointerup", end); q.addEventListener("pointercancel", end);
+  q.addEventListener("keydown", e => {
+    const step = e.shiftKey ? 1 : .25;
+    const moves = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+    if(moves[e.key]){
+      e.preventDefault(); sim.x += moves[e.key][0]; sim.y += moves[e.key][1];
+      clampPos(); q.setAttribute("transform", `translate(${sim.x} ${sim.y})`); markSimUsed(); announceMove();
+    } else if(e.key === "g" || e.key === "G" || e.key === "r" || e.key === "R"){
+      e.preventDefault(); rotateQ(true);
+    }
+  });
+}
+function rotateQ(keepFocus){
+  const Q = simQuincho(); const cx = sim.x + Q.w / 2, cy = sim.y + Q.d / 2;
+  sim.rot = !sim.rot;
+  const N = simQuincho(); sim.x = cx - N.w / 2; sim.y = cy - N.d / 2;
+  drawSim(); markSimUsed();
+  if(keepFocus) $("#simQ").focus();
+}
+function setSimModel(id){
+  sim.model = id;
+  const r = $(`#simModels input[value="${id}"]`); if(r) r.checked = true;
+  centerQ(); drawSim();
 }
 
-/* ---------- MODAL (mueve el form al popup) ---------- */
-const modal = $("#modal");
-let formHome, formNode;
-function openQuote(designId){
-  if(designId){ $("#f_design").value = designId; }
-  // mover el form al modal
-  formNode = $("#leadForm");
-  if(!formHome){ formHome = formNode.parentNode; }
-  $("#modalBody").appendChild(formNode);
-  modal.classList.add("open");
-  $("#modalTitle").textContent = designId
-    ? "Cotizá tu " + (CONFIG.designs.find(d=>d.id===designId)?.name || "quincho")
-    : "Pedí tu cotización";
-  track("open_quote", { design: designId || "sin_definir" });
-  setTimeout(()=> $("#f_name").focus(), 100);
-}
-function closeQuote(){
-  modal.classList.remove("open");
-  if(formHome && formNode){ formHome.appendChild(formNode); }  // devolver el form a la sección
-}
-$("#modalX").addEventListener("click", closeQuote);
-modal.addEventListener("click", e => { if(e.target === modal) closeQuote(); });
-document.addEventListener("keydown", e => { if(e.key === "Escape" && modal.classList.contains("open")) closeQuote(); });
+function initSim(){
+  $("#sim").hidden = false;
+  $("#simModels").innerHTML = CONFIG.designs.map(d =>
+    `<label><input type="radio" name="simModel" value="${d.id}" ${d.id === sim.model ? "checked" : ""}>${esc(d.name)}<small>${d.areaM2} m²</small></label>`).join("");
+  $$("#simModels input").forEach(r => r.addEventListener("change", () => { setSimModel(r.value); markSimUsed(); }));
 
-// CTAs que abren el form sin diseño preseleccionado y hacen scroll
-$$('a[href="#cotizar"]').forEach(a => a.addEventListener("click", ()=> track("hero_cta_click", { placement:a.dataset.cta||"link" })));
+  const onDims = () => {
+    const w = parseMeters($("#simW").value), d = parseMeters($("#simD").value);
+    const badW = w !== null && !validMeters(w), badD = d !== null && !validMeters(d);
+    setFieldErr($('[data-sim="w"]'), $("#simWerr"), badW, $("#simW"));
+    setFieldErr($('[data-sim="d"]'), $("#simDerr"), badD, $("#simD"));
+    sim.W = validMeters(w) ? w : null; sim.D = validMeters(d) ? d : null;
+    centerQ(); drawSim();
+    if(sim.W && sim.D) markSimUsed();
+  };
+  let t = null;
+  ["#simW", "#simD"].forEach(s => $(s).addEventListener("input", () => { clearTimeout(t); t = setTimeout(onDims, 250); }));
+  $("#simRotate").addEventListener("click", () => rotateQ(false));
+  $("#simCenter").addEventListener("click", () => { centerQ(); drawSim(); });
+  $("#simMsg").addEventListener("click", e => {
+    const b = e.target.closest("[data-sim-act]"); if(!b) return;
+    if(b.dataset.simAct === "rotate") rotateQ(false);
+    if(b.dataset.simAct === "model") setSimModel(b.dataset.id);
+    markSimUsed();
+  });
+  $("#simGo").addEventListener("click", () => {
+    const w = parseMeters($("#simW").value), d = parseMeters($("#simD").value);
+    if(!(validMeters(w) && validMeters(d))){
+      setFieldErr($('[data-sim="w"]'), $("#simWerr"), !validMeters(w), $("#simW"));
+      setFieldErr($('[data-sim="d"]'), $("#simDerr"), !validMeters(d), $("#simD"));
+      $("#simMsg").textContent = "Poné el ancho y el fondo de tu patio para agendar con esas medidas.";
+      (!validMeters(w) ? $("#simW") : $("#simD")).focus();
+      return;
+    }
+    const Q = simQuincho(), st = fitState(w, d, Q.w, Q.d);
+    goToAgenda(sim.model, {
+      w, d, label: `${fmtNum(w, 2)} × ${fmtNum(d, 2)} m (${Q.design.name}: ${st === "si" ? "entra" : st === "girado" ? "entra girado" : "no entra tal cual"})`
+    });
+  });
+  centerQ(); drawSim();
+}
 
-/* ---------- envío del lead (doble canal: WhatsApp o correo) ---------- */
-function setErr(field, on){ $(`[data-field="${field}"]`).classList.toggle("field--err", on); }
-function validateLead(){
+/* =====================================================================
+   AGENDA EN 4 PASOS
+   ===================================================================== */
+
+// Regla de calificación: función pura y única.
+// Califica = tiene el lugar, quiere construir en hasta 6 meses e invierte Gs. 48 millones o más.
+function isQualified(a){
+  return a.tiene_lugar === "si" && (a.plazo === "0_3" || a.plazo === "3_6") && a.inversion !== "menos_48";
+}
+// Celular paraguayo: 09xx xxx xxx o +595 9xx xxx xxx.
+function normalizePhone(raw){ return String(raw || "").replace(/[\s\-().]/g, ""); }
+function isValidPyMobile(raw){ return /^(?:\+?595|0)9\d{8}$/.test(normalizePhone(raw)); }
+
+const AG = { step: 1, sent: false, patio: null, reached: new Set([1]) };
+const radioVal = name => { const r = $(`#agendaForm input[name="${name}"]:checked`); return r ? r.value : ""; };
+const radioLabel = name => { const r = $(`#agendaForm input[name="${name}"]:checked`); return r ? r.closest("label").textContent.replace(/\s+/g, " ").trim() : ""; };
+const answers = () => ({ tiene_lugar: radioVal("tiene_lugar"), plazo: radioVal("plazo"), inversion: radioVal("inversion") });
+
+function setFieldErr(box, err, on, ctrl){
+  box.classList.toggle(box.classList.contains("q") ? "q--err" : "fld--err", on);
+  err.hidden = !on;
+  const ctrls = ctrl ? [ctrl] : $$("input, select", box);
+  ctrls.forEach(c => {
+    if(on){ c.setAttribute("aria-invalid", "true"); c.setAttribute("aria-describedby", err.id); }
+    else { c.removeAttribute("aria-invalid"); if(c.getAttribute("aria-describedby") === err.id && !c.closest(".sim__dims")) c.removeAttribute("aria-describedby"); }
+  });
+}
+function setErr(q, on){ const box = $(`#agendaForm [data-q="${q}"]`); setFieldErr(box, $("#err_" + q), on); }
+
+// Qué valida cada paso
+function stepChecks(n){
+  if(n === 1) return { modelo: !!radioVal("modelo") };
+  if(n === 2) return { tiene_lugar: !!radioVal("tiene_lugar"), plazo: !!radioVal("plazo"), inversion: !!radioVal("inversion") };
+  if(n === 3){
+    const c = { ciudad: $("#f_ciudad").value.trim().length >= 2 };
+    if(isQualified(answers())){ c.dia = !!$("#f_dia").value; c.franja = !!radioVal("franja"); }
+    return c;
+  }
   const name = $("#f_name").value.trim();
-  const phone = $("#f_phone").value.trim();
-  let ok = true;
-  setErr("name", !name); if(!name) ok = false;
-  const digits = phone.replace(/\D/g,"");
-  setErr("phone", digits.length < 6); if(digits.length < 6) ok = false;
-  return ok;
+  return { name: name.length >= 2 && /\p{L}/u.test(name), phone: isValidPyMobile($("#f_phone").value) };
 }
-function buildLeadPayload(){
-  const designId = $("#f_design").value;
-  const design = CONFIG.designs.find(d=>d.id===designId);
+function validateStep(n){
+  const checks = stepChecks(n);
+  let first = null, bad = 0;
+  Object.entries(checks).forEach(([q, ok]) => {
+    setErr(q, !ok);
+    if(!ok){ bad++; if(!first) first = $(`#agendaForm [data-q="${q}"] input, #agendaForm [data-q="${q}"] select`); }
+  });
+  $("#stepStatus").textContent = bad ? (bad === 1 ? "Revisá el campo marcado." : `Revisá los ${bad} campos marcados.`) : "";
+  if(first) first.focus();
+  return bad === 0;
+}
+
+function applyStep3Mode(){
+  const q = isQualified(answers());
+  $("#visitFields").hidden = !q;
+  $("#s3t").textContent = q ? "¿Cuándo te viene bien la visita?" : "¿Dónde sería el quincho?";
+  $("#s3hint").textContent = q ? "Te confirmamos día y hora por WhatsApp."
+                               : "Te mandamos la información por WhatsApp y, cuando quieras, coordinamos la visita.";
+  $("#stepSubmit").textContent = q ? "Pedir mi visita" : "Recibir información por WhatsApp";
+}
+
+function showStep(n, focus=true){
+  AG.step = n;
+  $$("#agendaForm .step").forEach(s => s.hidden = +s.dataset.step !== n);
+  $$("#prog li").forEach(li => {
+    const p = +li.dataset.p;
+    li.classList.toggle("is-done", p < n);
+    if(p === n) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current");
+  });
+  if(n === 3 || n === 4) applyStep3Mode();
+  $("#stepBack").hidden = n === 1;
+  $("#stepNext").hidden = n === 4;
+  $("#stepSubmit").hidden = n !== 4;
+  $("#stepStatus").textContent = "";
+  $("#stepLive").textContent = `Paso ${n} de 4: ${$(`#s${n}t`).textContent}`;
+  if(!AG.reached.has(n)){ AG.reached.add(n); track("agenda_paso", { paso: n }); }
+  if(focus) $(`#s${n}t`).focus({ preventScroll: true });
+}
+
+function goToAgenda(designId, patio){
+  if(designId && (designById(designId) || designId === "nose")){
+    const r = $(`#agendaForm input[name="modelo"][value="${designId}"]`); if(r){ r.checked = true; setErr("modelo", false); }
+  }
+  if(patio){ AG.patio = patio; $("#patioNoteTxt").textContent = patio.label; $("#patioNote").hidden = false; }
+  if(!AG.sent && AG.step !== 1) showStep(1, false);
+  $("#agenda").scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "start" });
+  const target = AG.sent ? $("#agendaDone") : $("#s1t");
+  target.focus({ preventScroll: true });
+}
+
+function fillDays(){
+  const sel = $("#f_dia");
+  const fmt = new Intl.DateTimeFormat("es-PY", { weekday: "long", day: "numeric", month: "long" });
+  const d = new Date(); d.setHours(12, 0, 0, 0);
+  for(let i = 1; i <= 14; i++){
+    d.setDate(d.getDate() + 1);
+    const o = document.createElement("option");
+    o.value = d.toISOString().slice(0, 10);
+    const t = fmt.format(d); o.textContent = t.charAt(0).toUpperCase() + t.slice(1);
+    sel.appendChild(o);
+  }
+}
+
+function buildPayload(){
+  const modelo = radioVal("modelo"), design = designById(modelo), a = answers(), q = isQualified(a);
+  const diaOpt = $("#f_dia").selectedOptions[0];
   return {
     name: $("#f_name").value.trim(),
     phone: $("#f_phone").value.trim(),
-    design: design ? design.name : "Sin definir",
-    design_id: designId || "",
-    message: $("#f_msg").value.trim(),
-    // atribución completa para tu CRM:
+    design: design ? designLabel(design) : "Sin definir",
+    design_id: design ? design.id : "",
+    price_from_gs: design ? design.priceFromGs : "",
+    message: "",
+    ...a,
+    tiene_lugar_label: radioLabel("tiene_lugar"),
+    plazo_label: radioLabel("plazo"),
+    inversion_label: radioLabel("inversion"),
+    calificado: q,
+    ciudad: $("#f_ciudad").value.trim(),
+    dia: q ? $("#f_dia").value : "",
+    dia_label: q && $("#f_dia").value ? diaOpt.textContent : "",
+    franja: q ? radioVal("franja") : "",
+    franja_label: q ? radioLabel("franja") : "",
+    medidas_patio: AG.patio ? AG.patio.label : "",
+    pedido: q ? "visita" : "informacion",
     source: ATTR_LABEL,
     first_touch: ATTR.first,
     last_touch: ATTR.last,
@@ -972,150 +1543,177 @@ function buildLeadPayload(){
     submitted_at: new Date().toISOString()
   };
 }
-function showSent(channel){
-  $("#leadOkMsg").textContent = channel === "whatsapp"
-    ? "Abrimos WhatsApp con tu mensaje. Si no se abrió, escribinos directamente."
-    : "Recibimos tu consulta. Te contactamos a la brevedad.";
-  $("#leadForm").classList.add("is-done");
+
+// Mensaje legible para WhatsApp. No dice si calificó.
+function buildWaMessage(p){
+  const lines = [
+    `Soy ${p.name}. Celular: ${p.phone}.`,
+    `Modelo: ${p.design_id ? p.design + " · desde " + formatGs(p.price_from_gs) : "No sé todavía"}`,
+    `¿Tengo el lugar?: ${p.tiene_lugar_label}`,
+    `¿Para cuándo?: ${p.plazo_label}`,
+    `Inversión pensada: ${p.inversion_label}`,
+    `Zona: ${p.ciudad}`
+  ];
+  if(p.pedido === "visita") lines.push(`Visita: ${p.dia_label}, a la ${p.franja_label.toLowerCase()} (a confirmar)`);
+  if(p.medidas_patio) lines.push(`Medidas del patio: ${p.medidas_patio}`);
+  return lines.join("\n");
+}
+function waGreeting(p){
+  return p.pedido === "visita" ? "Hola 👋 quiero agendar una visita sin costo." : "Hola 👋 quiero recibir información sobre los quinchos.";
 }
 
-async function sendWhatsapp(){
-  if(!validateLead()) return;
-  const payload = buildLeadPayload();
-
-  // POST al CRM en segundo plano; si falla, igual continúa con WhatsApp
-  if(CONFIG.crm.endpoint){
-    fetch(CONFIG.crm.endpoint, {
-      method:"POST",
-      headers:{ "Content-Type":"text/plain;charset=utf-8" }, // evita preflight con Apps Script
-      body: JSON.stringify(payload)
-    }).catch(e => console.warn("CRM no respondió.", e));
+// CRM en segundo plano: keepalive deja terminar el envío aunque la página navegue a WhatsApp.
+function sendToCrm(payload){
+  const url = CONFIG.crm.endpoint;
+  if(!url) return;
+  const body = JSON.stringify(payload);
+  try{
+    fetch(url, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body })
+      .catch(e => console.warn("CRM no respondió.", e));
+  }catch(e){
+    try{ navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: "text/plain;charset=UTF-8" })); }
+    catch(e2){ console.warn("CRM no disponible.", e2); }
   }
-
-  track("lead_submit", { design: payload.design });
-  track("whatsapp_click", { placement:"lead_form", design: payload.design });
-
-  const waMsg = `Hola, soy ${payload.name}. Celular: ${payload.phone}. Quincho: ${payload.design}.` +
-                (payload.message ? ` Consulta: ${payload.message}` : "");
-  window.open(waLink(waMsg), "_blank", "noopener");
-  showSent("whatsapp");
 }
-$("#leadWhatsapp").addEventListener("click", sendWhatsapp);
+// Abre WhatsApp sin bloqueos: en celular y navegadores de Instagram/Facebook navega en la misma pestaña
+// (pausa corta para que salgan los eventos); en computadora abre una pestaña nueva dentro del mismo toque.
+function openWhatsapp(url){
+  const ua = navigator.userAgent || "";
+  const inApp = /FBAN|FBAV|FB_IAB|Instagram|Line\/|; wv\)/i.test(ua);
+  const mobile = inApp || /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || matchMedia("(pointer: coarse)").matches;
+  if(!mobile){
+    const w = window.open(url, "_blank");
+    if(w){ try{ w.opener = null; }catch(e){} return; }
+  }
+  setTimeout(() => { window.location.href = url; }, 350);
+}
 
-/* ---------- observa qué diseño mira la gente (embudo) ---------- */
-function watchDesignViews(){
-  if(!("IntersectionObserver" in window)) return;
+function showDone(p, url){
+  const rows = [["Modelo", p.design_id ? `${p.design} · desde ${formatGs(p.price_from_gs)}` : "No sé todavía"], ["Zona", p.ciudad]];
+  if(p.pedido === "visita") rows.push(["Visita", `${p.dia_label}, ${p.franja_label.toLowerCase()} (a confirmar)`]);
+  if(p.medidas_patio) rows.push(["Patio", p.medidas_patio]);
+  rows.push(["Te escribimos al", p.phone]);
+  $("#doneList").innerHTML = rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  $("#doneTitle").textContent = `¡Listo, ${p.name.split(" ")[0]}!`;
+  $("#doneMsg").textContent = p.pedido === "visita"
+    ? "Abrimos WhatsApp con tu pedido de visita. Envialo y te confirmamos día y hora por ahí."
+    : "Abrimos WhatsApp con tu consulta. Envialo y te mandamos la información por ahí.";
+  $("#waOpenLink").href = url;
+  $("#agendaForm").hidden = true;
+  $("#agendaDone").hidden = false;
+  $("#agendaDone").focus({ preventScroll: true });
+}
+
+function onAgendaSubmit(e){
+  e.preventDefault();
+  if(AG.sent) return;                       // sin envíos duplicados
+  if(AG.step !== 4){ nextStep(); return; }  // Enter en pasos intermedios = Siguiente
+  if(!validateStep(4)) return;
+  AG.sent = true;
+  const btn = $("#stepSubmit"); btn.disabled = true; btn.setAttribute("aria-busy", "true");
+
+  const p = buildPayload();
+  const url = waLink(buildWaMessage(p), waGreeting(p));
+  sendToCrm(p);
+  // Exactamente un evento por envío válido. Sin datos personales.
+  const ev = { design: p.design_id || "sin_definir", plazo: p.plazo, inversion: p.inversion };
+  try{ track(p.calificado ? "generate_lead" : "consulta_general", ev); }catch(err){ console.warn("No se pudo registrar el evento.", err); }
+  showDone(p, url);
+  openWhatsapp(url);
+}
+function nextStep(){
+  if(AG.sent || !validateStep(AG.step)) return;
+  showStep(Math.min(4, AG.step + 1));
+}
+
+function initAgenda(){
+  const form = $("#agendaForm");
+  form.hidden = false;
+  fillDays();
+  form.addEventListener("submit", onAgendaSubmit);
+  $("#stepNext").addEventListener("click", nextStep);
+  $("#stepBack").addEventListener("click", () => { if(AG.step > 1) showStep(AG.step - 1); });
+  // limpiar el error al corregir
+  ["modelo", "tiene_lugar", "plazo", "inversion", "franja"].forEach(n =>
+    $$(`input[name="${n}"]`, form).forEach(r => r.addEventListener("change", () => setErr(n, false))));
+  [["#f_ciudad", "ciudad"], ["#f_dia", "dia"], ["#f_name", "name"], ["#f_phone", "phone"]].forEach(([s, q]) =>
+    $(s).addEventListener("input", () => setErr(q, false)));
+  $("#patioNoteX").addEventListener("click", () => { AG.patio = null; $("#patioNote").hidden = true; });
+  showStep(1, false);
+
+  // Todo lo que lleva a la agenda
+  $$("[data-pick]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); goToAgenda(a.dataset.pick); track("open_quote", { design: a.dataset.pick }); }));
+  $$('a[href="#agenda"]:not([data-pick])').forEach(a => a.addEventListener("click", e => { e.preventDefault(); goToAgenda(null); track("cta_agendar", { placement: a.dataset.cta || "link" }); }));
+}
+
+/* ---------- barra inferior, header nocturno, brasas, entradas ---------- */
+function initObservers(){
+  if(!("IntersectionObserver" in window)){ $$("[data-reveal]").forEach(el => el.classList.add("is-in")); return; }
+  // brasas: se pausan fuera de pantalla
+  $$(".hero__media, .agenda").forEach(el => new IntersectionObserver(([e]) => el.classList.toggle("is-paused", !e.isIntersecting)).observe(el));
+  // entradas suaves
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("is-in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  $$("[data-reveal]").forEach(el => io.observe(el));
+  // barra inferior
+  const bar = $("#mbar"), barBtn = $("#mbar .btn");
+  let heroIn = true, agendaIn = false;
+  const upd = () => { const on = !heroIn && !agendaIn; bar.classList.toggle("is-on", on); bar.setAttribute("aria-hidden", String(!on)); barBtn.tabIndex = on ? 0 : -1; };
+  new IntersectionObserver(([e]) => { heroIn = e.isIntersecting; upd(); }).observe($("#heroActions"));
+  new IntersectionObserver(([e]) => { agendaIn = e.isIntersecting; upd(); }, { threshold: 0.05 }).observe($("#agenda"));
+  // header de noche sobre las secciones oscuras
+  const head = $("#head"), dark = new Set();
+  const hio = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? dark.add(e.target) : dark.delete(e.target)); head.classList.toggle("head--night", dark.size > 0); },
+    { rootMargin: "0px 0px -92% 0px" });
+  $$('[data-tone="dark"], .foot').forEach(el => hio.observe(el));
+  // modelo que mira la gente
   const seen = new Set();
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => {
-      if(en.isIntersecting && !seen.has(en.target.id)){
-        seen.add(en.target.id);
-        track("view_design", { design: en.target.id.replace("card-","") });
-      }
-    });
-  }, { threshold:.5 });
-  $$(".card").forEach(c => io.observe(c));
+  const vio = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting && !seen.has(e.target.id)){ seen.add(e.target.id); track("view_design", { design: e.target.dataset.design }); }
+  }), { threshold: .5 });
+  $$(".model").forEach(m => vio.observe(m));
 }
 
-/* ---------- GALERÍA DE OBRAS ---------- */
-const CAT_LABEL = { quincho: "Quinchos", piscina: "Piscinas" };
-let galleryFilter = "all";
-
-function galleryList(){
-  const items = (CONFIG.gallery || []).filter(g => g && g.src);
-  return galleryFilter === "all" ? items : items.filter(g => g.cat === galleryFilter);
-}
-
-function renderGalleryFilters(){
-  const box = $("#galeriaFilters"); box.innerHTML = "";
-  const cats = [...new Set((CONFIG.gallery || []).map(g => g.cat).filter(Boolean))];
-  if(cats.length < 2) return;                  // sin filtro si hay una sola categoría
-  const make = (val, label) => {
-    const b = document.createElement("button");
-    b.className = "chip" + (galleryFilter === val ? " is-on" : "");
-    b.textContent = label; b.dataset.cat = val;
-    b.addEventListener("click", () => { galleryFilter = val; renderGallery(); track("gallery_filter", { cat: val }); });
-    box.appendChild(b);
-  };
-  make("all", "Todas");
-  cats.forEach(c => make(c, CAT_LABEL[c] || c));
-}
-
-function renderGallery(){
-  renderGalleryFilters();
-  const grid = $("#galeria"); grid.innerHTML = "";
-  const items = galleryList();
-  if(!items.length){
-    grid.innerHTML = `<div class="galeria__empty">Todavía no cargaste fotos. Subilas a <b>imagenes/</b> y agregalas en <b>CONFIG.gallery</b>.</div>`;
-    return;
-  }
-  items.forEach((g, i) => {
-    const btn = document.createElement("button");
-    btn.className = "gitem"; btn.type = "button"; btn.dataset.index = i;
-    btn.setAttribute("aria-label", "Ampliar foto: " + (g.alt || "obra"));
-    btn.innerHTML = `
-      ${g.cat ? `<span class="gitem__tag">${CAT_LABEL[g.cat] || g.cat}</span>` : ""}
-      <img src="${g.src}" alt="${g.alt || "Obra de miquincho"}" loading="lazy">
-      <span class="gitem__zoom" aria-hidden="true">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
-      </span>`;
-    btn.addEventListener("click", () => openLightbox(i));
-    grid.appendChild(btn);
+/* ---------- compartir ---------- */
+function copyText(txt){
+  if(navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(txt);
+  return new Promise((resolve, reject) => {
+    const ta = document.createElement("textarea"); ta.value = txt; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); let ok = false; try{ ok = document.execCommand("copy"); }catch(e){}
+    ta.remove(); ok ? resolve() : reject(new Error("copy failed"));
   });
 }
-
-function wireGalleryToggle(){
-  const btn = $("#galeriaToggle"), wrap = $("#galeriaWrap"), txt = $("#galeriaToggleTxt");
-  btn.addEventListener("click", () => {
-    const willOpen = wrap.hidden;
-    wrap.hidden = !willOpen;
-    btn.setAttribute("aria-expanded", String(willOpen));
-    txt.textContent = willOpen ? "Ocultar fotos" : "Fotos";
-    if(willOpen){
-      renderGallery();
-      wrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      track("gallery_open", {});
+function initShare(){
+  const box = $("#share"), btn = $("#shareBtn"), panel = $("#sharePanel"), status = $("#shareStatus");
+  const { url, title, text } = CONFIG.share;
+  const logShare = method => track("share", { method, content_type: "pagina", item_id: "home" });
+  box.hidden = false;
+  btn.addEventListener("click", async () => {
+    if(navigator.share){
+      try{ await navigator.share({ title, text, url }); logShare("nativo"); return; }
+      catch(err){ if(err && err.name === "AbortError") return; }
     }
+    btn.setAttribute("aria-controls", "sharePanel");
+    const open = panel.hidden; panel.hidden = !open; btn.setAttribute("aria-expanded", String(open));
+  });
+  const wa = $("#shareWa");
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(text + " " + url);
+  wa.addEventListener("click", () => logShare("whatsapp"));
+  $("#shareCopy").addEventListener("click", () => {
+    copyText(url).then(() => { status.textContent = "¡Enlace copiado!"; logShare("copiar_enlace"); })
+                 .catch(() => { status.textContent = "No pudimos copiarlo. El enlace es: " + url; });
+    setTimeout(() => { status.textContent = ""; }, 5000);
   });
 }
-
-/* ---------- LIGHTBOX (visor) ---------- */
-const lb = $("#lightbox");
-let lbIndex = 0;
-
-function openLightbox(i){
-  const items = galleryList(); if(!items.length) return;
-  lbIndex = (i + items.length) % items.length;
-  const g = items[lbIndex];
-  $("#lbImg").src = g.src;
-  $("#lbImg").alt = g.alt || "Obra de miquincho";
-  $("#lbCaption").textContent = g.alt || "";
-  lb.classList.add("open");
-  track("gallery_view_photo", { src: g.src });
-}
-function closeLightbox(){ lb.classList.remove("open"); $("#lbImg").src = ""; }
-function lbStep(d){ openLightbox(lbIndex + d); }
-
-$("#lbClose").addEventListener("click", closeLightbox);
-$("#lbPrev").addEventListener("click", () => lbStep(-1));
-$("#lbNext").addEventListener("click", () => lbStep(1));
-lb.addEventListener("click", e => { if(e.target === lb) closeLightbox(); });
-document.addEventListener("keydown", e => {
-  if(!lb.classList.contains("open")) return;
-  if(e.key === "Escape") closeLightbox();
-  if(e.key === "ArrowRight") lbStep(1);
-  if(e.key === "ArrowLeft") lbStep(-1);
-});
 
 /* ---------- init ---------- */
 loadAnalytics();
-wireBrand();
-renderDesigns();
-renderPromo();
-watchDesignViews();
-wireGalleryToggle();
-renderGallery();
-track("page_view", {});
+applyPrices();
+renderConfigContent();
+initHeroVideo();
+initSim();
+initAgenda();
+initShare();
+initObservers();
 </script>
 </body>
 </html>

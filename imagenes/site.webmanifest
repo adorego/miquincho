@@ -1,6 +1,7 @@
 {
-  "name": "miquincho.com.py",
-  "short_name": "miquincho",
+  "name": "Miquincho",
+  "short_name": "Miquincho",
+  "start_url": "/",
   "icons": [
     { "src": "/imagenes/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/imagenes/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
